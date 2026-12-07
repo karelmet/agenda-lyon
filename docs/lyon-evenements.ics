@@ -7,601 +7,10 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-SUMMARY:🎤 MARINE LEONARDI
-DTSTART:20261201T190000Z
-DTEND:20261201T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7avF3@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Marine LeonardiMauvaise graineNe vous inquiétez pas\, son mar
- i la préfère sur scène qu'en cuisine.Marine Leonardi décortique avec c
- ynisme et humour noir les contrariétés du quotidien\, du couple en passa
- nt par la maternité. Un spectacle libérateur dont vous sortirez en pensa
- nt: j'osais pas le dire .Production :Agapè & All Good Production\n\n🎟 
- Billetterie : https://www.ticketmaster.fr/fr/manifestation/marine-leonardi
- -billet/idmanif/646068/idtier/18864121
-LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/marine-leonardi-billet/id
- manif/646068/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 COMEDY CLUB
-DTSTART:20261201T193000Z
-DTEND:20261201T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7oPbw@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
-  explosive !Le Complexe café-théâtre a minutieusement sélectionné pou
- r vous une équipe d’artistes qui maîtrisent l’art du stand-up comme 
- personne !Que vous aimiez l’humour décalé\, l’observation sarcastiqu
- e de la vie quotidienne\, ou les réflexions profondes habilement déguis
- ées en punchlines\, il y en aura pour tous les goûts et nous vous…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/comedy-clu
- b-billet/idmanif/658274/idseance/4465632
-LOCATION:LE COMPLEXE CAFE-THEATRE\, 7 RUE DES CAPUCINS -\, 69001\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
- f/658274/idseance/4465632
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 EMBRASSE TA MERE
-DTSTART:20261201T193000Z
-DTEND:20261201T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7G-uN@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:ESPACE GERSON PRESENTE : EMBRASSE TA MEREAlors qu’elles pren
- nent la route pour enterrer un membre de la famille\, Nina et sa mère pro
- fitent du voyage pour déterrer quelques haches de guerre bien tranchantes
- .Une chose est certaine : il n’y a pas que les pneus de la voiture qui v
- ont crever ! Yolande\, c’est cette mère envahissante et limite abusive
- \, que l’on n’aurait pas voulu avoir. Celle qui vous…\n\n🎟 Billet
- terie : https://www.ticketmaster.fr/fr/manifestation/embrasse-ta-mere-bill
- et/idmanif/657355/idtier/18864121
-LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/embrasse-ta-mere-billet/i
- dmanif/657355/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🖼 EXPOSITION ROBERT DOISNEAU (jusqu'au 5 févr.)
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261130T162723Z
-UID:run-cd63958197cfac54@agenda-lyon
-CATEGORIES:Exposition
-DESCRIPTION:📅 Du 2 déc. 2026 au 5 févr. 2027.\n\nLA SUCRIÈRE - LYON 
- :EXPOSITION ROBERT DOISNEAU - INSTANTS DONNESL'exposition Robert Doisneau.
-  Instants Donnés vous propose un parcours prodigieux de plus de 400 photo
- graphies pour découvrir l'œuvre de ce célèbre photographe ! La Sucriè
- re à Lyon accueille une rétrospective d’envergure consacrée à Robert
-  Doisneau\, l’un des plus grands maîtres de la photographie du XXe siè
- cle.\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/ex
- position-robert-doisneau-billet/idmanif/658717/idtier/18864121
-LOCATION:LA SUCRIERE\, 49-50 quai Rambaud\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/exposition-robert-doisnea
- u-billet/idmanif/658717/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LE PORTEUR D'HISTOIRE
-DTSTART:20261202T180000Z
-DTEND:20261202T203000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7u-4J@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-porteur
- -d-histoire-billet/idmanif/663770/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/le-porteur-d-histoire-bil
- let/idmanif/663770/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 SLIFT
-DTSTART:20261202T190000Z
-DTEND:20261202T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7GbCa@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:La SAS (L-R-21-3557/L-R-21-3559) en accord avec Radical Produc
- tion présente Chaque album précédent du lumineux et puissant trio fran
- çais SLIFT — les frères Jean et Rémi Fossat et le batteur Canek Flore
- s\, leur ami depuis le lycée — était une fantasia : un assemblage de g
- enres et de formes qui permettait au groupe d’improviser\, de développe
- r des thèmes jusqu’à ce qu’ils semblent spiraler ensemble…\n\n🎟
-  Billetterie : https://www.ticketmaster.fr/fr/manifestation/slift-billet/i
- dmanif/656705/idtier/18864121
-LOCATION:LE TRANSBORDEUR\, 3 BD STALINGRAD\, 69100\, Villeurbanne
-URL:https://www.ticketmaster.fr/fr/manifestation/slift-billet/idmanif/6567
- 05/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 MARINE LEONARDI
-DTSTART:20261202T190000Z
-DTEND:20261202T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7kFja@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Marine LeonardiMauvaise graineNe vous inquiétez pas\, son mar
- i la préfère sur scène qu'en cuisine.Marine Leonardi décortique avec c
- ynisme et humour noir les contrariétés du quotidien\, du couple en passa
- nt par la maternité. Un spectacle libérateur dont vous sortirez en pensa
- nt: j'osais pas le dire .Production :Agapè & All Good Production\n\n🎟 
- Billetterie : https://www.ticketmaster.fr/fr/manifestation/marine-leonardi
- -billet/idmanif/639852/idtier/18864121
-LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/marine-leonardi-billet/id
- manif/639852/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 LA GRANDE SOPHIE
-DTSTART:20261202T193000Z
-DTEND:20261202T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7Fk0O@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:Concert « LA GRANDE SOPHIE » à RADIANT - BELLEVUE (Caluire 
- Et Cuire). Genre : Chanson Francaise / Chanson Francaise. Réservation via
-  le lien de billetterie ci-dessous.\n\n🎟 Billetterie : https://www.tick
- etmaster.fr/fr/manifestation/la-grande-sophie-billet/idmanif/642210/idtier
- /18864121
-LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
-URL:https://www.ticketmaster.fr/fr/manifestation/la-grande-sophie-billet/i
- dmanif/642210/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 COMEDY CLUB
-DTSTART:20261202T193000Z
-DTEND:20261202T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7oPbS@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
-  explosive !Le Complexe café-théâtre a minutieusement sélectionné pou
- r vous une équipe d’artistes qui maîtrisent l’art du stand-up comme 
- personne !Que vous aimiez l’humour décalé\, l’observation sarcastiqu
- e de la vie quotidienne\, ou les réflexions profondes habilement déguis
- ées en punchlines\, il y en aura pour tous les goûts et nous vous…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/comedy-clu
- b-billet/idmanif/658274/idseance/4465633
-LOCATION:LE COMPLEXE CAFE-THEATRE\, 7 RUE DES CAPUCINS -\, 69001\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
- f/658274/idseance/4465633
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
-DTSTART:20261202T193000Z
-DTEND:20261202T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A78Euf@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:A Noël\, les vœux\, c’est comme les chocolats\, il ne faut
-  pas en abuser\, sous peine de les voir se réaliser !S’aimer ou ne pas 
- s’aimer au lycée peut-il avoir une incidence sur votre vie ?Embarquez p
- our une destination inconnue qui peut définitivement changer votre destin
- …Ou pas !Vous êtes prêts ? Alors : Make a wish…\n\n🎟 Billetterie 
- : https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-bi
- llet/idmanif/673374/idseance/4427354
-LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-
- billet/idmanif/673374/idseance/4427354
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
- ’ANNEE PROCHAINE
-DTSTART:20261202T200000Z
-DTEND:20261202T223000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7CAGz@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
- istanclacMise en scène : Valérian MoutaweAvec : Céline Aquin en alterna
- nce avec Delphine Leputh\, Mehdi Benyahia\, Manon Gauthier\, Thomas Giraud
- \, Yvan Lecomte31 décembre\, un tueur en série particulièrement sordide
-  est repéré dans les hauteurs de Gap. Son nombre de victimes s'élèvera
- it à plus de 30 personnes. Pendant ce temps-là\, Emile\,…\n\n🎟 Bill
- etterie : https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-a
- vant-l-annee-billet/idmanif/667879/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-avant-l
- -annee-billet/idmanif/667879/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LE PORTEUR D'HISTOIRE
-DTSTART:20261203T180000Z
-DTEND:20261203T203000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7u-4E@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-porteur
- -d-histoire-billet/idmanif/663770/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/le-porteur-d-histoire-bil
- let/idmanif/663770/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 IMANY
-DTSTART:20261203T190000Z
-DTEND:20261203T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7ueOE@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:ImanyVoix singulière\, puissante et lumineuse\, Imany s’imp
- ose depuis plus de 10 ans avec des créations scéniques époustouflantes
- \, alors ne manquez pas ce concert exceptionnel au Radiant-Bellevue.Après
-  avoir envoûté le monde avec « Voodoo Cello » — un projet unique où
-  sa voix s’entrelace aux harmonies de huit violoncelles et qui a donné 
- lieu à une tournée de plus de 100 dates à travers l’Europe et…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/imany-bill
- et/idmanif/660315/idtier/18864121
-LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
-URL:https://www.ticketmaster.fr/fr/manifestation/imany-billet/idmanif/6603
- 15/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 MARINE LEONARDI
-DTSTART:20261203T190000Z
-DTEND:20261203T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-rZ7SnyZ1A774Jf@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Marine LeonardiMauvaise graineNe vous inquiétez pas\, son mar
- i la préfère sur scène qu'en cuisine.Marine Leonardi décortique avec c
- ynisme et humour noir les contrariétés du quotidien\, du couple en passa
- nt par la maternité. Un spectacle libérateur dont vous sortirez en pensa
- nt: j'osais pas le dire .Production :Agapè & All Good Production\n\n🎟 
- Billetterie : https://www.ticketmaster.fr/fr/manifestation/marine-leonardi
- -billet/idmanif/626983/idtier/18864121
-LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/marine-leonardi-billet/id
- manif/626983/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 COMEDY CLUB
-DTSTART:20261203T193000Z
-DTEND:20261203T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7oPbV@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
-  explosive !Le Complexe café-théâtre a minutieusement sélectionné pou
- r vous une équipe d’artistes qui maîtrisent l’art du stand-up comme 
- personne !Que vous aimiez l’humour décalé\, l’observation sarcastiqu
- e de la vie quotidienne\, ou les réflexions profondes habilement déguis
- ées en punchlines\, il y en aura pour tous les goûts et nous vous…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/comedy-clu
- b-billet/idmanif/658274/idseance/4465634
-LOCATION:LE COMPLEXE CAFE-THEATRE\, 7 RUE DES CAPUCINS -\, 69001\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
- f/658274/idseance/4465634
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
-DTSTART:20261203T193000Z
-DTEND:20261203T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A78Eu4@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:A Noël\, les vœux\, c’est comme les chocolats\, il ne faut
-  pas en abuser\, sous peine de les voir se réaliser !S’aimer ou ne pas 
- s’aimer au lycée peut-il avoir une incidence sur votre vie ?Embarquez p
- our une destination inconnue qui peut définitivement changer votre destin
- …Ou pas !Vous êtes prêts ? Alors : Make a wish…\n\n🎟 Billetterie 
- : https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-bi
- llet/idmanif/673374/idseance/4427355
-LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-
- billet/idmanif/673374/idseance/4427355
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LA BAJON
-DTSTART:20261203T193000Z
-DTEND:20261203T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7uMqP@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:La Bajon Zen Être humoriste aujourd’hui\, c’est comme enf
- ermer undiabétique dans une confiserie « Dites-donc ! Avec ce qu’il se
-  passe en ce moment vousdevez avoir du boulot les humoristes… ! » Cette
-  phrase\, La Bajon l’entend tousles jours.\n\n🎟 Billetterie : https:/
- /www.ticketmaster.fr/fr/manifestation/la-bajon-billet/idmanif/666610/idtie
- r/18864121
-LOCATION:LE TOBOGGAN\, 14 AV JEAN MACÉ\, 69150\, Decines Charpieu
-URL:https://www.ticketmaster.fr/fr/manifestation/la-bajon-billet/idmanif/6
- 66610/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
- ’ANNEE PROCHAINE
-DTSTART:20261203T200000Z
-DTEND:20261203T223000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7CAGy@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
- istanclacMise en scène : Valérian MoutaweAvec : Céline Aquin en alterna
- nce avec Delphine Leputh\, Mehdi Benyahia\, Manon Gauthier\, Thomas Giraud
- \, Yvan Lecomte31 décembre\, un tueur en série particulièrement sordide
-  est repéré dans les hauteurs de Gap. Son nombre de victimes s'élèvera
- it à plus de 30 personnes. Pendant ce temps-là\, Emile\,…\n\n🎟 Bill
- etterie : https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-a
- vant-l-annee-billet/idmanif/667879/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-avant-l
- -annee-billet/idmanif/667879/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LE PORTEUR D'HISTOIRE
-DTSTART:20261204T180000Z
-DTEND:20261204T203000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7u-4I@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-porteur
- -d-histoire-billet/idmanif/663770/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/le-porteur-d-histoire-bil
- let/idmanif/663770/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 DISIZ
-DTSTART:20261204T190000Z
-DTEND:20261204T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7F-Pd@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:Concert « DISIZ » à HALLE TONY GARNIER (Lyon). Genre : Rock
-  / Pop. Réservation via le lien de billetterie ci-dessous.\n\n🎟 Billet
- terie : https://www.ticketmaster.fr/fr/manifestation/disiz-billet/idmanif/
- 643508/idtier/18864121
-LOCATION:HALLE TONY GARNIER\, 20 PLACE DOCTEURS MERIEUX\, 69007\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/disiz-billet/idmanif/6435
- 08/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 GAROU 'SOLO' - GAROU
-DTSTART:20261204T193000Z
-DTEND:20261204T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-rZ7SnyZ1A7e7u-@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:RADIANT-BELLEVUE (L-R-21-3056/ L-R-21-3896) et Les 2 Belges Pr
- oductions présentent en accord avec Wolfgang entertainment et O&D Product
- ionsGAROU« SOLO »\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/m
- anifestation/garou-solo-billet/idmanif/620800/idtier/18864121
-LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
-URL:https://www.ticketmaster.fr/fr/manifestation/garou-solo-billet/idmanif
- /620800/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
-DTSTART:20261204T193000Z
-DTEND:20261204T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A78Eup@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:A Noël\, les vœux\, c’est comme les chocolats\, il ne faut
-  pas en abuser\, sous peine de les voir se réaliser !S’aimer ou ne pas 
- s’aimer au lycée peut-il avoir une incidence sur votre vie ?Embarquez p
- our une destination inconnue qui peut définitivement changer votre destin
- …Ou pas !Vous êtes prêts ? Alors : Make a wish…\n\n🎟 Billetterie 
- : https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-bi
- llet/idmanif/673374/idseance/4427356
-LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/tu-voeux-ou-tu-voeux-pas-
- billet/idmanif/673374/idseance/4427356
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 MOUNI'S - ONE MAN CHUUUUUT
-DTSTART:20261204T193000Z
-DTEND:20261204T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7oe8P@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Le Festival Humour VilleurVanne édition 8 ouvre le rideau sur
-  Mouni's et One Man Chuuut. Attends-toi à du mime\, des rebondissements a
- bsurdes et une comédie conçue pour toutes les générations.\n\n🎟 Bil
- letterie : https://www.ticketmaster.fr/fr/manifestation/mouni-s-one-man-ch
- uuuuut-billet/idmanif/676125/idseance/4442425
-LOCATION:CENTRE CULTUREL - CCVA\, 234 COURS EMILE ZOLA\, 69100\, Villeurba
- nne
-URL:https://www.ticketmaster.fr/fr/manifestation/mouni-s-one-man-chuuuuut-
- billet/idmanif/676125/idseance/4442425
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
- ’ANNEE PROCHAINE
-DTSTART:20261204T200000Z
-DTEND:20261204T223000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7CAuZ@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
- istanclacMise en scène : Valérian MoutaweAvec : Céline Aquin en alterna
- nce avec Delphine Leputh\, Mehdi Benyahia\, Manon Gauthier\, Thomas Giraud
- \, Yvan Lecomte31 décembre\, un tueur en série particulièrement sordide
-  est repéré dans les hauteurs de Gap. Son nombre de victimes s'élèvera
- it à plus de 30 personnes. Pendant ce temps-là\, Emile\,…\n\n🎟 Bill
- etterie : https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-a
- vant-l-annee-billet/idmanif/667879/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-avant-l
- -annee-billet/idmanif/667879/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 COMEDY CLUB
-DTSTART:20261204T210000Z
-DTEND:20261204T233000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7uz38@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
-  explosive !Le Complexe café-théâtre a minutieusement sélectionné pou
- r vous une équipe d’artistes qui maîtrisent l’art du stand-up comme 
- personne !Que vous aimiez l’humour décalé\, l’observation sarcastiqu
- e de la vie quotidienne\, ou les réflexions profondes habilement déguis
- ées en punchlines\, il y en aura pour tous les goûts et nous vous…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/comedy-clu
- b-billet/idmanif/658274/idseance/4378490
-LOCATION:LE COMPLEXE CAFE-THEATRE\, 7 RUE DES CAPUCINS -\, 69001\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
- f/658274/idseance/4378490
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LE PORTEUR D'HISTOIRE
-DTSTART:20261205T180000Z
-DTEND:20261205T203000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7u-4t@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-porteur
- -d-histoire-billet/idmanif/663770/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/le-porteur-d-histoire-bil
- let/idmanif/663770/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 55ASKY
-DTSTART:20261205T190000Z
-DTEND:20261205T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A78e0J@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:Artiste émergent français\, 55ASKY développe une musique hy
- bride et émotionnelle où la voix devient un instrument à part entière.
-  Issu de la scène hyperpop\, digicore et des musiques électroniques alte
- rnatives\, son univers musical se caractérise par une hybridation des gen
- res\, mêlant rap\, pop expérimentale\, reggaeton\, qcom ou encore shatta
- . En constante évolution\, il explore de nouvelles sonorités…\n\n🎟 
- Billetterie : https://www.ticketmaster.fr/fr/manifestation/55asky-billet/i
- dmanif/671226/idseance/4402926
-LOCATION:LE SUCRE\, 50 QUAI RAMBAUD\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/55asky-billet/idmanif/671
- 226/idseance/4402926
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 SEBASTIEN TELLIER
-DTSTART:20261205T190000Z
-DTEND:20261205T213000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7u-GK@agenda-lyon
-CATEGORIES:Concert
-DESCRIPTION:Multi-instrumentiste de talent\, Sébastien Tellier a exploré
-  avec ses six albums studios divers territoires entre pop\, folk(s) et él
- ectronique. Il revient en 2026 avec un septième nouvel album\, “Kiss Th
- e Beast“\, déclaration maximaliste\, à la fois éclectique et cohéren
- te\, qui revisite tout le spectre sonore exploré au cours de sa carrière
- \, tout en le projetant vers de nouveaux territoires…\n\n🎟 Billetteri
- e : https://www.ticketmaster.fr/fr/manifestation/sebastien-tellier-billet/
- idmanif/663684/idtier/18864121
-LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
-URL:https://www.ticketmaster.fr/fr/manifestation/sebastien-tellier-billet/
- idmanif/663684/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 VILLEURVANNE - PLATEAU HUMORISTES - PLATEAU DE 10 HUMORISTES
-DTSTART:20261205T193000Z
-DTEND:20261205T220000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7oeoO@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Le Festival Humour VilleurVanne édition 8 soir 2 réunit dix 
- voix acérées sur une seule scène. Installe-toi\, choisis ton préféré
-  et prépare-toi à éclater de rire.Dix humoristes se partagent une scèn
- e dans un showcase rythméVote la même nuit pour ton humoriste préféré
-  via l'applicationDécouvre des talents locaux\, français et internationa
- ux sélectionnés avec soinDes sketchs tous publics conçus pour…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/villeurvan
- ne-plateau-humoristes-billet/idmanif/676130/idseance/4442460
-LOCATION:CENTRE CULTUREL - CCVA\, 234 COURS EMILE ZOLA\, 69100\, Villeurba
- nne
-URL:https://www.ticketmaster.fr/fr/manifestation/villeurvanne-plateau-humo
- ristes-billet/idmanif/676130/idseance/4442460
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
- ’ANNEE PROCHAINE
-DTSTART:20261205T200000Z
-DTEND:20261205T223000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7CAuv@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
- istanclacMise en scène : Valérian MoutaweAvec : Céline Aquin en alterna
- nce avec Delphine Leputh\, Mehdi Benyahia\, Manon Gauthier\, Thomas Giraud
- \, Yvan Lecomte31 décembre\, un tueur en série particulièrement sordide
-  est repéré dans les hauteurs de Gap. Son nombre de victimes s'élèvera
- it à plus de 30 personnes. Pendant ce temps-là\, Emile\,…\n\n🎟 Bill
- etterie : https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-a
- vant-l-annee-billet/idmanif/667879/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/dernier-reveillon-avant-l
- -annee-billet/idmanif/667879/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 COMEDY CLUB
-DTSTART:20261205T210000Z
-DTEND:20261205T233000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7uz3o@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
-  explosive !Le Complexe café-théâtre a minutieusement sélectionné pou
- r vous une équipe d’artistes qui maîtrisent l’art du stand-up comme 
- personne !Que vous aimiez l’humour décalé\, l’observation sarcastiqu
- e de la vie quotidienne\, ou les réflexions profondes habilement déguis
- ées en punchlines\, il y en aura pour tous les goûts et nous vous…\n\n
- 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/comedy-clu
- b-billet/idmanif/658274/idseance/4378491
-LOCATION:LE COMPLEXE CAFE-THEATRE\, 7 RUE DES CAPUCINS -\, 69001\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
- f/658274/idseance/4378491
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎭 LA MISERABLE
-DTSTART:20261206T150000Z
-DTEND:20261206T173000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7ue-A@agenda-lyon
-CATEGORIES:Théâtre
-DESCRIPTION:La misérableJulie Depardieu interprète avec justesse et brio
-  le personnage de Juliette Drouet\, la muse du grand Victor Hugo\, dans «
-  La Misérable »\, une pièce mise en scène par Stefan Druet Toukaïeff.
- « « La Misérable »\, c’est la mise en lumière de l’ombre de Victo
- r Hugo\, Juliette Drouet\, qui raconte 50 ans d’un amour fou et d’une 
- emprise réciproque. C’est la docilité d’une femme indocile qui…\n
- \n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/la-miser
- able-billet/idmanif/660317/idtier/18864121
-LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
-URL:https://www.ticketmaster.fr/fr/manifestation/la-miserable-billet/idman
- if/660317/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎤 LE PETIT COIFFEUR
-DTSTART:20261206T160000Z
-DTEND:20261206T183000Z
-DTSTAMP:20261130T162723Z
-UID:tm-ZkyMmBwZ1A7usx3@agenda-lyon
-CATEGORIES:Stand-up / humour
-DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PETIT COIFFEURUne pièce
-  écrite et mise en scène par Jean-Philippe DaguerreDistribution lyonnais
- e : Romy Chenelat\, Bruno Fontaine\, Yohan Genin\, Amandine Longeac\, Paul
-  ValyDécors : Juliette AzzopardiCostumes : Alain BlanchotMusiques : Herv
- é HaineLumières : Moïse HillChorégraphie : Florentine HoudiniereAssist
- ant à la mise en scène : Hervé HaineAprès le succès de…\n\n🎟 Bil
- letterie : https://www.ticketmaster.fr/fr/manifestation/le-petit-coiffeur-
- billet/idmanif/665779/idtier/18864121
-LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/le-petit-coiffeur-billet/
- idmanif/665779/idtier/18864121
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎵 CORY WONG
 DTSTART:20261207T180000Z
 DTEND:20261207T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gz8g@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GIANTSTEPS 75 PRÉSENTE : CORY WONGCory Wong est un guitariste
@@ -611,16 +20,16 @@ DESCRIPTION:GIANTSTEPS 75 PRÉSENTE : CORY WONGCory Wong est un guitariste
  une carrière solo prolifique et multiplie les collaborations avec des art
  istes comme Jon Batiste\, Chromeo\, Victor Wooten ou…\n\n🎟 Billetteri
  e : https://www.ticketmaster.fr/fr/manifestation/cory-wong-billet/idmanif/
- 659313/idtier/18864121
+ 659313/idseance/4338435
 LOCATION:LE TRANSBORDEUR\, 3 BD STALINGRAD\, 69100\, Villeurbanne
 URL:https://www.ticketmaster.fr/fr/manifestation/cory-wong-billet/idmanif/
- 659313/idtier/18864121
+ 659313/idseance/4338435
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261208T193000Z
 DTEND:20261208T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uz4Z@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -636,10 +45,29 @@ URL:https://www.ticketmaster.fr/fr/manifestation/comedy-club-billet/idmani
  f/658274/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🖼 EXPOSITION ROBERT DOISNEAU (jusqu'au 12 févr.)
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261207T163329Z
+UID:run-cd63958197cfac54@agenda-lyon
+CATEGORIES:Exposition
+DESCRIPTION:📅 Du 9 déc. 2026 au 12 févr. 2027.\n\nLA SUCRIÈRE - LYON
+  :EXPOSITION ROBERT DOISNEAU - INSTANTS DONNESL'exposition Robert Doisneau
+ . Instants Donnés vous propose un parcours prodigieux de plus de 400 phot
+ ographies pour découvrir l'œuvre de ce célèbre photographe ! La Sucri
+ ère à Lyon accueille une rétrospective d’envergure consacrée à Robe
+ rt Doisneau\, l’un des plus grands maîtres de la photographie du XXe si
+ ècle.\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/
+ exposition-robert-doisneau-billet/idmanif/658717/idtier/18864121
+LOCATION:LA SUCRIERE\, 49-50 quai Rambaud\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/exposition-robert-doisnea
+ u-billet/idmanif/658717/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261209T180000Z
 DTEND:20261209T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4s@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -653,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MINITEL !
 DTSTART:20261209T190000Z
 DTEND:20261209T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7upvy@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:RPO PRÉSENTE : MINITEL!Minitel est composé de Christophe Dub
@@ -672,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BENJAMIN BIOLAY
 DTSTART:20261209T190000Z
 DTEND:20261209T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ue-k@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Benjamin BiolayBenjamin Biolay dévoile sur la scène du Radia
@@ -691,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 HK - HK - “LE JOUR OÙ J’AI RENCONTRÉ BREL”
 DTSTART:20261209T193000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Kby@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:HK “Le jour où j’ai rencontré Brel”FR - Chanson« Le 1
@@ -710,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KOSTIA
 DTSTART:20261209T193000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvqb@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : KOSTIA« T’es pas un Homme si t’a
@@ -729,7 +157,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261209T200000Z
 DTEND:20261209T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAue@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -748,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261210T180000Z
 DTEND:20261210T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4w@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -762,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SAMUEL BAMBI
 DTSTART:20261210T190000Z
 DTEND:20261210T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FMQ4@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Stand-up / humour « SAMUEL BAMBI » à BOURSE DU TRAVAIL (Lyo
@@ -777,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261210T193000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uz3K@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -796,7 +224,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KOSTIA
 DTSTART:20261210T193000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvq_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : KOSTIA« T’es pas un Homme si t’a
@@ -814,7 +242,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE BOURGEOIS GENTILHOMME
 DTSTART:20261210T193000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ue-6@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le Bourgeois GentilhommeSous la direction de Jérémie Lippman
@@ -834,7 +262,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261210T200000Z
 DTEND:20261210T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAud@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -853,7 +281,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GAUVAIN SERS
 DTSTART:20261211T190000Z
 DTEND:20261211T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7a03p@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GAUVAIN SERSLe retour de Gauvain SersUn quatrième album aprè
@@ -872,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MARGUERITE
 DTSTART:20261211T190000Z
 DTEND:20261211T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gx8K@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Après un premier tube certifié platine\, « Les filles\, les
@@ -891,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 RESTO BASKET   ULTRA MOULE
 DTSTART:20261211T190000Z
 DTEND:20261211T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u4e8@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LES ABATTOIRS PRESENTENT : RESTO BASKET ULTRA MOULEUltramoule 
@@ -910,7 +338,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 TIMOTHEE CURADO
 DTSTART:20261211T190000Z
 DTEND:20261211T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A7AtrF@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Et si on voyait l'École autrement ? Depuis 3 ans\, chacun a p
@@ -929,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ROMAN DODUIK - ROMAN DODUIK - ADORABLE
 DTSTART:20261211T190000Z
 DTEND:20261211T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CK_Y@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:A 23 ans Roman Doduik est devenu malgré lui la nouvelle star 
@@ -948,7 +376,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KOSTIA
 DTSTART:20261211T193000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GvqO@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : KOSTIA« T’es pas un Homme si t’a
@@ -966,7 +394,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE BOURGEOIS GENTILHOMME
 DTSTART:20261211T193000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ue-F@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le Bourgeois GentilhommeSous la direction de Jérémie Lippman
@@ -985,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CLASSE MOYENNE
 DTSTART:20261211T193000Z
 DTEND:20261211T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78x4f@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Durée : 1hDès 12 ansTexte et interprétation : Mickaël Biè
@@ -1005,7 +433,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261211T200000Z
 DTEND:20261211T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAu7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1024,7 +452,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261211T210000Z
 DTEND:20261211T233000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uz3f@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1044,7 +472,7 @@ SUMMARY:🎭 LE NOEL FANTASMAGIQUE DE W. ARRIBART - LE NOEL FANTASMAGIQUE
  DE
 DTSTART:20261212T153000Z
 DTEND:20261212T180000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GPqv@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:LES DERNIERS COUCHES PRÉSENTE : LE NOEL FANTASMAGIQUE DE WILL
@@ -1063,7 +491,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE GRAND SACRIPANT
 DTSTART:20261212T174500Z
 DTEND:20261212T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7udFe@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACEGERSON PRESENTE : LE GRAND SACRIPANT“Et si on prenait 
@@ -1082,7 +510,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261212T180000Z
 DTEND:20261212T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4S@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1096,7 +524,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SAM SAUVAGE - SAM SAUVAGE   1ère partie
 DTSTART:20261212T190000Z
 DTEND:20261212T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A71ZAp@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:La SAS (L-R-21-3557/L-R-21-3559) en accord avec Uni-t présent
@@ -1110,7 +538,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SOFIA BELABBES
 DTSTART:20261212T190000Z
 DTEND:20261212T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7k8fM@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Stand-up / humour « SOFIA BELABBES » à SALLE VICTOR HUGO (L
@@ -1125,7 +553,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE JAMBON
 DTSTART:20261212T193000Z
 DTEND:20261212T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C8q0@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Peut-on annoncer qu’on a gagné au loto à des amis qui vien
@@ -1146,7 +574,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261212T200000Z
 DTEND:20261212T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAuA@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1165,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KOSTIA
 DTSTART:20261212T201500Z
 DTEND:20261212T224500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvq-@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : KOSTIA« T’es pas un Homme si t’a
@@ -1183,7 +611,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261212T210000Z
 DTEND:20261212T233000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uz34@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1202,7 +630,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 AXEL BAUER
 DTSTART:20261213T190000Z
 DTEND:20261213T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7a3uo@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LES VISITEURS DU SOIR ET ACCELERATION PRESENTENT : AXEL BAUERG
@@ -1221,7 +649,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LALOU - LALOU : Qui n'a pas de nom de spectacle
 DTSTART:20261214T193000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A71d_6@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Furax (2L-R-25-3432 & 3L-R-25-3433) présente LALOU : Qui n'a 
@@ -1240,7 +668,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oPbU@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1259,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 EMBRASSE TA MERE
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-u0@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : EMBRASSE TA MEREAlors qu’elles pren
@@ -1278,7 +706,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 OLDELAF
 DTSTART:20261215T193000Z
 DTEND:20261215T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G3bU@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:BELLEVUE SAS PRÉSENTE : OLDELAFContact PMR : billetterie@radi
@@ -1292,7 +720,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261216T180000Z
 DTEND:20261216T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4V@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1306,7 +734,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SOWETO GOSPEL CHOIR
 DTSTART:20261216T190000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-Gx@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:SOWETO GOSPEL CHOIR – POU ZOT!UNE CÉLÉBRATION MUSICALE DE 
@@ -1325,7 +753,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261216T193000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uzf_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1344,7 +772,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JEANNE ELIMA
 DTSTART:20261216T193000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvqo@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Être à la hauteur n’est pas qu’une question de taille. F
@@ -1363,7 +791,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261216T200000Z
 DTEND:20261216T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAu6@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1382,7 +810,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261217T180000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4g@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1396,7 +824,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 FFF
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FUGt@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:ELDORADO ET ALIAS PRESENTENT : FFFPremière partie : JANGO JAN
@@ -1415,7 +843,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LEMAN
 DTSTART:20261217T190000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7a9kp@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Le spectacle initialement prévu le vendredi 23 octobre 2026 e
@@ -1434,7 +862,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JEANNE ELIMA
 DTSTART:20261217T193000Z
 DTEND:20261217T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvq3@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Être à la hauteur n’est pas qu’une question de taille. F
@@ -1453,7 +881,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261217T200000Z
 DTEND:20261217T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAuF@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1472,7 +900,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261218T180000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4U@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1486,7 +914,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 D'JAL
 DTSTART:20261218T190000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A773Zp@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:« Après deux shows à guichets fermés\, plus de 200 représ
@@ -1505,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JEANNE ELIMA
 DTSTART:20261218T193000Z
 DTEND:20261218T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GvqK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Être à la hauteur n’est pas qu’une question de taille. F
@@ -1524,7 +952,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261218T200000Z
 DTEND:20261218T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAua@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1543,7 +971,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261218T210000Z
 DTEND:20261218T233000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uz3b@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1562,7 +990,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE GRAND SACRIPANT
 DTSTART:20261219T174500Z
 DTEND:20261219T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7udFd@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACEGERSON PRESENTE : LE GRAND SACRIPANT“Et si on prenait 
@@ -1581,7 +1009,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261219T180000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4M@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1595,7 +1023,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261219T190000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uzfZ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1614,7 +1042,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 BERNARD WERBER
 DTSTART:20261219T190000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ayrb@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:BERNARD WERBER« V.I.E » - 2026 Le spectacle V.I.E pour VOYAG
@@ -1633,7 +1061,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 AMANDINE LOURDEL
 DTSTART:20261219T193000Z
 DTEND:20261219T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7k_At@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Stand-up / humour « AMANDINE LOURDEL » à RADIANT - BELLEVUE
@@ -1649,7 +1077,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261219T200000Z
 DTEND:20261219T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAu8@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1668,7 +1096,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JEANNE ELIMA
 DTSTART:20261219T201500Z
 DTEND:20261219T224500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gvqf@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Être à la hauteur n’est pas qu’une question de taille. F
@@ -1686,7 +1114,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PETIT COIFFEUR
 DTSTART:20261220T160000Z
 DTEND:20261220T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7usxK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PETIT COIFFEURUne pièce
@@ -1705,7 +1133,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CHANTAL LADESOU
 DTSTART:20261220T160000Z
 DTEND:20261220T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ap0N@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:BB PRODUCTION\, en accord avec CASSONADE\, PrésenteCHANTAL LA
@@ -1724,7 +1152,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ANTHONY KAVANAGH
 DTSTART:20261220T170000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gbb_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:BB PRODUCTION présente en accord avec VIRAGE PRODUCTIONSANTHO
@@ -1738,7 +1166,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 FABRICE LUCHINI LIT VICTOR HUGO
 DTSTART:20261221T190000Z
 DTEND:20261221T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uEF9@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Fabrice LuchiniLIT VICTOR HUGODans cette création mise en sc
@@ -1757,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 FABRICE LUCHINI LIT VICTOR HUGO
 DTSTART:20261222T190000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ud8w@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Fabrice LuchiniLIT VICTOR HUGODans cette création mise en sc
@@ -1776,7 +1204,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oPbM@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1795,7 +1223,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 EMBRASSE TA MERE
 DTSTART:20261222T193000Z
 DTEND:20261222T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-uP@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : EMBRASSE TA MEREAlors qu’elles pren
@@ -1814,7 +1242,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261223T180000Z
 DTEND:20261223T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4z@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1828,7 +1256,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE GRAND SACRIPANT
 DTSTART:20261223T193000Z
 DTEND:20261223T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7udF7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACEGERSON PRESENTE : LE GRAND SACRIPANT“Et si on prenait 
@@ -1848,7 +1276,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261223T200000Z
 DTEND:20261223T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAuo@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1867,7 +1295,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE GRAND SACRIPANT
 DTSTART:20261226T174500Z
 DTEND:20261226T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7udFA@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACEGERSON PRESENTE : LE GRAND SACRIPANT“Et si on prenait 
@@ -1886,7 +1314,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261226T180000Z
 DTEND:20261226T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-4y@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -1900,7 +1328,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261226T190000Z
 DTEND:20261226T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uzf7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1920,7 +1348,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261226T200000Z
 DTEND:20261226T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAu3@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -1939,7 +1367,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GOSPEL MUSIC TOUR - GOSPEL MUSIC TOUR AND THE SOUNDS OF SOUL
 DTSTART:20261228T180000Z
 DTEND:20261228T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o38t@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GOSPEL MUSIC TOUR AND THE SOUNDS OF SOUL ProgrammeMinuit Chré
@@ -1958,7 +1386,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261229T193000Z
 DTEND:20261229T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oPbz@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -1977,7 +1405,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 3 - L'IMPRO FFF
 DTSTART:20261229T193000Z
 DTEND:20261229T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gbv0@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Tous les derniers mardis de chaque moisConçue par Cécile Gir
@@ -1996,7 +1424,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20261230T180000Z
 DTEND:20261230T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-pZ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -2010,7 +1438,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 COMEDY CLUB
 DTSTART:20261230T193000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uzf-@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:PLATEAU D HUMORISTESUn plateau d’humoristes pour une soirée
@@ -2029,7 +1457,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
 DTSTART:20261230T193000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oaj0@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:A Noël\, les vœux\, c’est comme les chocolats\, il ne faut
@@ -2048,7 +1476,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20261230T200000Z
 DTEND:20261230T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAuK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -2067,7 +1495,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE COMEDY CLUB DU 31 DECEMBRE
 DTSTART:20261231T170000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78zPE@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Un plateau d’humoristes pour une soirée explosive !Le Compl
@@ -2086,7 +1514,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JEREMIE RENERS
 DTSTART:20261231T170000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C3AZ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Est-ce de la magie ? Est-ce du stand-up ?Je n'en ai aucune id
@@ -2105,7 +1533,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
 DTSTART:20261231T170000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78zJd@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Que feriez-vous si vous pouviez rembobiner le film de votre vi
@@ -2124,7 +1552,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 DE QUOI JE ME MELE
 DTSTART:20261231T170000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78zPg@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:our sauver leur mariage\, Marion et Mathieu ont une idée orig
@@ -2144,7 +1572,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SOUS LE SAPIN LES EMMERDES
 DTSTART:20261231T170000Z
 DTEND:20261231T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78zPz@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Comment un réveillon tranquille va être troublé par la venu
@@ -2162,7 +1590,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 REVEILLON FLAMENCO
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o7bM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:La Cie Anda Jaleo propose un concert de Flamenco où se mêler
@@ -2182,7 +1610,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PUTAIN DE REVEILLON
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMuK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Le réveillon parfait s’annonce pour Philomène\, dans quelq
@@ -2201,7 +1629,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE GRAND SOIR DE l'ANNEE
 DTSTART:20261231T190000Z
 DTEND:20261231T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78erk@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRÉSENTE : LE GRAND SOIR DE L'ANNEE\n\n🎟 Bil
@@ -2215,7 +1643,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PARLONS PEU PARLONS FESSES
 DTSTART:20261231T200000Z
 DTEND:20261231T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMuf@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Et si on arrêtait enfin de tourner autour du pot... pour parl
@@ -2234,7 +1662,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 EN FACE DE L'IMMEUBLE D'EN FACE
 DTSTART:20261231T210000Z
 DTEND:20261231T233000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78zPw@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:La rencontre improbable et follement drôle entre Sammy\, un c
@@ -2252,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PORTEUR D'HISTOIRE
 DTSTART:20270102T180000Z
 DTEND:20270102T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u-pv@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PORTEUR D'HISTOIRE\n\n
@@ -2266,7 +1694,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 TU VOEUX OU TU VOEUX PAS
 DTSTART:20270102T193000Z
 DTEND:20270102T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oajP@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:A Noël\, les vœux\, c’est comme les chocolats\, il ne faut
@@ -2285,7 +1713,7 @@ SUMMARY:🎤 DERNIER REVEILLON AVANT L'ANNEE - DERNIER REVEILLON AVANT L
  ’ANNEE PROCHAINE
 DTSTART:20270102T200000Z
 DTEND:20270102T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CAuf@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Genre : Comédie horrifiqueDurée : 1h25Texte : Compagnie du B
@@ -2304,7 +1732,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LE PETIT COIFFEUR
 DTSTART:20270103T160000Z
 DTEND:20270103T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7usxf@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : LE PETIT COIFFEURUne pièce
@@ -2323,7 +1751,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ETIENNE DAHO
 DTSTART:20270104T190000Z
 DTEND:20270104T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78POP@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « ETIENNE DAHO » à RADIANT - BELLEVUE (Caluire Et C
@@ -2339,7 +1767,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 DE QUOI JE ME MELE
 DTSTART:20270105T193000Z
 DTEND:20270105T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAAf@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Pour sauver leur mariage\, Marion et Mathieu ont une idée ori
@@ -2358,7 +1786,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SELLIG - SELLIG - EPISODE 7
 DTSTART:20270106T193000Z
 DTEND:20270106T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uOqs@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:AG PRODUCTION PRÉSENTE : SELLIG EPISODE 7 Dans l’Épisode 7
@@ -2377,7 +1805,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LAURA DOMENGE
 DTSTART:20270106T193000Z
 DTEND:20270106T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAs@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Humoriste\, autrice\, scénariste\, comédienne et réalisatri
@@ -2396,7 +1824,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 L'AFFAIRE DE LA RUE LOURCINE
 DTSTART:20270106T193000Z
 DTEND:20270106T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ud8S@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:L’Affaire de la Rue de Lourcine« L’Affaire de la rue de L
@@ -2415,7 +1843,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ACID ARAB LIVE
 DTSTART:20270107T180000Z
 DTEND:20270107T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o4PS@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Acid Arab construit depuis plus de dix ans l’une des signatu
@@ -2434,7 +1862,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LAURA DOMENGE
 DTSTART:20270107T193000Z
 DTEND:20270107T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAw@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Humoriste\, autrice\, scénariste\, comédienne et réalisatri
@@ -2453,7 +1881,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 L'AFFAIRE DE LA RUE LOURCINE
 DTSTART:20270107T193000Z
 DTEND:20270107T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ud8V@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:L’Affaire de la Rue de Lourcine« L’Affaire de la rue de L
@@ -2472,7 +1900,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ISABELLE AUBRET
 DTSTART:20270108T190000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CFOk@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:ALEXANDRE SORIN PRODUCTIONS PRESENTE : Après avoir conclu ses
@@ -2491,7 +1919,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 THE MUSICAL STORY OF ELVIS
 DTSTART:20270108T190000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G7Cd@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GERARD DROUOT PRODUCTIONS ET ELDORADO PRESENTENT : THE MUSICAL
@@ -2509,7 +1937,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JERSEY
 DTSTART:20270108T190000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78P4M@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Les JERSEY vont vite… mais ne laissent jamais rien au hasard
@@ -2529,7 +1957,7 @@ SUMMARY:🎵 GOLDMEN - CONCERT 100% GOLDMAN A FGJ - GOLDMEN - CONCERT 100%
   GOLDMAN
 DTSTART:20270108T190000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A7vEfo@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GINGER PRÉSENTE : GOLDMEN - CONCERT 100% GOLDMANDe Goldman à
@@ -2548,7 +1976,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ALEX DI MAMBRO
 DTSTART:20270108T190000Z
 DTEND:20270108T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Ib8@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Alex Di Mambro est fasciné par l’absurdité du monde dans l
@@ -2567,7 +1995,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LAURA DOMENGE
 DTSTART:20270108T193000Z
 DTEND:20270108T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAS@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Humoriste\, autrice\, scénariste\, comédienne et réalisatri
@@ -2586,7 +2014,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 THOMAS MARTY
 DTSTART:20270109T160000Z
 DTEND:20270109T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7a333@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Après le succès de son premier spectacle\, Thomas Marty revi
@@ -2601,7 +2029,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULIA MEVEL
 DTSTART:20270109T174500Z
 DTEND:20270109T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAxk@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : JULIA MEVELL’énergie pop d’une h
@@ -2620,7 +2048,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ANA GODEFROY
 DTSTART:20270109T190000Z
 DTEND:20270109T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FxfU@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ANA GODEFROY“on s’accroche”Avec « on s’accroche »\, 
@@ -2639,7 +2067,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 QUATUOR DEBUSSY
 DTSTART:20270109T193000Z
 DTEND:20270109T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ud8g@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Quatuor DebussyLes Danses hongroises déchaînées !Un souffle
@@ -2658,7 +2086,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 CALI
 DTSTART:20270109T193000Z
 DTEND:20270109T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uJPa@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:TOBOGGAN PRÉSENTE : CALIEn tournéeCali revient sur scène po
@@ -2677,7 +2105,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LAURA DOMENGE
 DTSTART:20270109T201500Z
 DTEND:20270109T224500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAV@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Humoriste\, autrice\, scénariste\, comédienne et réalisatri
@@ -2696,7 +2124,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MARIZA
 DTSTART:20270110T170000Z
 DTEND:20270110T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G34E@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « MARIZA » à L'AMPHITHEATRE (Lyon). Genre : Pop / P
@@ -2711,7 +2139,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 DE QUOI JE ME MELE
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAA4@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Pour sauver leur mariage\, Marion et Mathieu ont une idée ori
@@ -2730,7 +2158,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 PUNK.E.S
 DTSTART:20270112T193000Z
 DTEND:20270112T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7bN@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:PUNK.E.S« PUNK.E.S ou comment nous ne sommes pas devenues cé
@@ -2749,7 +2177,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ONE NIGHT OF QUEEN
 DTSTART:20270113T190000Z
 DTEND:20270113T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A7eZfS@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Richard Walter productions (licence n°R-2022006816 - R2022008
@@ -2768,7 +2196,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LAURENT VOULZY
 DTSTART:20270113T193000Z
 DTEND:20270113T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7bJ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Laurent VoulzyLaurent Voulzy est de retour au Radiant-Bellevue
@@ -2787,7 +2215,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CECILE MARX
 DTSTART:20270113T193000Z
 DTEND:20270113T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_0J@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : CECILE MARXEt si nos moments de ridic
@@ -2806,7 +2234,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KEVIN LEVY
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gx3A@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Kevin Levy apprend qu’il est Cocu après 9 ans de relation.A
@@ -2825,7 +2253,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 KINO
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gg0e@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Alors que tout allait bien dans sa vie… elle est arrivée. L
@@ -2842,7 +2270,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 RICHARD SABAK
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gg_s@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LDC\, en accord avec DEUSPEED PRODUCTIONS\, PrésententRICHARD
@@ -2856,7 +2284,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ARIANE BRODIER
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GNj8@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Un homme bon\, c’est une qualité.Une femme bonne… c’est
@@ -2875,7 +2303,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 THOMAS ANGELVY
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-ut@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Stand-up / humour « THOMAS ANGELVY » à BOURSE DU TRAVAIL (L
@@ -2890,7 +2318,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CARTE BLANCHE d'A THOU BOUT d'CHANT
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAU@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Stand-up / humour « CARTE BLANCHE d'A THOU BOUT d'CHANT » à
@@ -2906,7 +2334,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LES CHEVALIERS DU FIEL
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CZoe@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Les Chevaliers du FieldansVacances à DubaïQuelle est la dest
@@ -2921,7 +2349,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CECILE MARX
 DTSTART:20270114T193000Z
 DTEND:20270114T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_0E@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : CECILE MARXEt si nos moments de ridic
@@ -2940,7 +2368,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 POTICHE
 DTSTART:20270114T193000Z
 DTEND:20270114T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7bE@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:PoticheLa comédie « Potiche »\, mise en scène par Charles 
@@ -2959,7 +2387,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ELODIE ARNOULD
 DTSTART:20270114T193000Z
 DTEND:20270114T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMqJ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Elodie Arnould Bijou de famille L’humour\, le plus précieux
@@ -2978,7 +2406,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JOVANY - LE DERNIER SALTIMBANQUE
 DTSTART:20270114T200000Z
 DTEND:20270114T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Uuy@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:De et avec : Jovany Une malle s'ouvre…Bienvenue dans le gren
@@ -2995,7 +2423,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GIEDRE
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GP_g@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GiedRé\, ce qu’elle aime bien dans la vie\, c’est écrire
@@ -3014,7 +2442,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 MORGANE CADIGNAN
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G61v@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:S’arranger avec la réalité\, déformer les faits\, omettre
@@ -3032,7 +2460,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ELIOTT DOYLE
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G976@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Eliott Doyle fait son spectacle ! Vous avez de quoi noter pour
@@ -3049,7 +2477,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 AMY LONDON
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gx36@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:« J’étais pas prête »\, c’est l’histoire d’une pro
@@ -3068,7 +2496,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE FILIP
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GIGw@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le Filip – en rodageUne soirée tranquille ? Non\, Le Filip 
@@ -3087,7 +2515,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PHILIPPE CAVERIVIERE
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7aaq_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LDC\, en accord avec GILBERT COULLIER PRODUCTIONS et PHILGOOD 
@@ -3102,7 +2530,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LA SOIRÉE DRÔLEMENT BIEN
 DTSTART:20270115T190000Z
 DTEND:20270115T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oo8I@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LA SOIRÉE DRÔLEMENT BIEN Le vendredi 15 janvier\, la Halle T
@@ -3121,7 +2549,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CECILE MARX
 DTSTART:20270115T193000Z
 DTEND:20270115T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_0I@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : CECILE MARXEt si nos moments de ridic
@@ -3140,7 +2568,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 MOGUIZ
 DTSTART:20270115T193000Z
 DTEND:20270115T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7awo9@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Coucou ! avec MoguizMoguiz est devenu un véritable phénomèn
@@ -3159,7 +2587,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 LEANDRE
 DTSTART:20270115T200000Z
 DTEND:20270115T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FVFw@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:SAS THEATRE DE L'ODEON PRÉSENTE : Léandre - Privilégié De 
@@ -3177,7 +2605,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 MARC-ANTOINE LE BRET
 DTSTART:20270116T130000Z
 DTEND:20270116T153000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GKZM@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:La séance est avancée à 14h00.Les billets restent valables 
@@ -3196,7 +2624,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 THOMAS POITEVIN
 DTSTART:20270116T170000Z
 DTEND:20270116T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G9oM@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Si la vie est une chanson\, nous sommes beaucoup à faire du y
@@ -3214,7 +2642,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULIA MEVEL
 DTSTART:20270116T174500Z
 DTEND:20270116T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAx6@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : JULIA MEVELL’énergie pop d’une h
@@ -3233,7 +2661,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 FILLS MONKEY
 DTSTART:20270116T190000Z
 DTEND:20270116T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-u9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:FILLS MONKEY – WE WILL DRUM YOULes Fills Monkey\, c’est un
@@ -3252,7 +2680,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 EMY
 DTSTART:20270116T190000Z
 DTEND:20270116T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GF7-@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES DERNIERS COUCHES PRÉSENTE : EMYD’aussi loin qu’elle s
@@ -3270,7 +2698,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 GUIGUI POP
 DTSTART:20270116T190000Z
 DTEND:20270116T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G7G_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Guigui est au milieu de sa vie\, entre le Gui et le Gui. Une p
@@ -3289,7 +2717,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 YANN GUILLARME
 DTSTART:20270116T190000Z
 DTEND:20270116T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GkJK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Libre!Adjectif. Se dit d’une personne qui a le pouvoir\, le 
@@ -3308,7 +2736,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 OLIVIER DE BENOIST
 DTSTART:20270116T193000Z
 DTEND:20270116T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-v6@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Olivier de Benoist cherchait le bonheur et il a trouvé une fa
@@ -3327,7 +2755,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CAMILLE CHAMOUX
 DTSTART:20270116T193000Z
 DTEND:20270116T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7azpZ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES DERNIERS COUCHES présentent\, en accord avec Ruq Spectacl
@@ -3345,7 +2773,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 CECILE MARX
 DTSTART:20270116T201500Z
 DTEND:20270116T224500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_0t@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : CECILE MARXEt si nos moments de ridic
@@ -3364,7 +2792,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 NASH
 DTSTART:20270117T160000Z
 DTEND:20270117T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G-uS@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:BONCHOURAvec beaucoup de sincérité et une énergie communica
@@ -3383,7 +2811,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PAUL DE SAINT SERNIN
 DTSTART:20270117T160000Z
 DTEND:20270117T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7a8f7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:NUMERO 10 - MAKAYAS - M&G Présente : PAUL DE SAINT SERNINNouv
@@ -3402,7 +2830,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 IL A LA COTE DEVOS
 DTSTART:20270117T160000Z
 DTEND:20270117T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMqU@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Il a la côte DevosDaniel BenoinUn spectacle à savourer comme
@@ -3421,7 +2849,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ALEXIS LE ROSSIGNOL
 DTSTART:20270117T170000Z
 DTEND:20270117T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gb-M@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Après 150 représentations à guichet fermé de son deuxième
@@ -3440,7 +2868,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 CLEMENT VIKTOROVITCH
 DTSTART:20270119T190000Z
 DTEND:20270119T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GbxA@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Clément Viktorovitch\, docteur en science politique soucieux 
@@ -3459,7 +2887,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 DE QUOI JE ME MELE
 DTSTART:20270119T193000Z
 DTEND:20270119T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAAp@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Pour sauver leur mariage\, Marion et Mathieu ont une idée ori
@@ -3478,7 +2906,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270120T180000Z
 DTEND:20270120T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCv@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3497,7 +2925,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 TETE
 DTSTART:20270120T190000Z
 DTEND:20270120T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gb46@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LDC présente\, en accord avec ZOUAVETété : Le Tour Solo Sol
@@ -3516,7 +2944,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SELLIG - SELLIG - EPISODE 7
 DTSTART:20270120T193000Z
 DTEND:20270120T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78oZp@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:AG PRODUCTION PRÉSENTE : SELLIG EPISODE 7 Dans l’Épisode 7
@@ -3535,7 +2963,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE PERE
 DTSTART:20270120T193000Z
 DTEND:20270120T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7j7@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le PèreSacrée aux Oscars grâce à son adaptation au cinéma
@@ -3554,7 +2982,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270121T180000Z
 DTEND:20270121T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCe@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3573,7 +3001,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 FLAVIA COELHO
 DTSTART:20270121T190000Z
 DTEND:20270121T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uUvZ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:FLAVIA COELHO BR/FR – Sono Mondiale –Piano-Voix Flavia Coe
@@ -3592,7 +3020,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ZAOUI
 DTSTART:20270121T190000Z
 DTEND:20270121T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_AS@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Après le succès phénoménal de Thérapie Taxi\, Zaoui se la
@@ -3609,7 +3037,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 MERYEM BENOUA
 DTSTART:20270121T190000Z
 DTEND:20270121T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7kfaz@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:En accord avec Philippe Delmas OrganisationMERYEM BENOUA« Ref
@@ -3627,7 +3055,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ORANGE BLOSSOM
 DTSTART:20270121T193000Z
 DTEND:20270121T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7CvkZ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Orange Blossom invite à un voyage hors du commun\, à la croi
@@ -3646,7 +3074,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE PERE
 DTSTART:20270121T193000Z
 DTEND:20270121T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7jA@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le PèreSacrée aux Oscars grâce à son adaptation au cinéma
@@ -3666,7 +3094,7 @@ SUMMARY:🎭 SIMONE VEIL\, LES COMBATS D'UNE EFFRONTEE - SIMONE VEIL\, LES
   COMBATS
 DTSTART:20270121T193000Z
 DTEND:20270121T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMqb@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Simone Veil\, Les combats d'une effrontée Cristiana Reali « 
@@ -3684,7 +3112,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270122T180000Z
 DTEND:20270122T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCd@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3703,7 +3131,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DE MICHEL BERGER A FRANCE GALL-TRIBUTE
 DTSTART:20270122T193000Z
 DTEND:20270122T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G0Ce@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:DE MICHEL BERGER A FRANCE GALL-TRIBUTELa France des années 70
@@ -3720,7 +3148,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 FÉLIX RADU
 DTSTART:20270122T193000Z
 DTEND:20270122T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78x49@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Durée : 1h15Dès 12 ansProduction : Arachnée ProductionsFél
@@ -3738,7 +3166,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ADOPTE UNE VIEILLE.COM - ADOPTE UNE VIEILLE COM
 DTSTART:20270123T160000Z
 DTEND:20270123T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G9p3@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES FOUS RIRES PRÉSENTE : ADOPTE UNE VIEILLE COMGinette est u
@@ -3755,7 +3183,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULIA MEVEL
 DTSTART:20270123T174500Z
 DTEND:20270123T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAxF@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : JULIA MEVELL’énergie pop d’une h
@@ -3774,7 +3202,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270123T180000Z
 DTEND:20270123T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UC7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3793,7 +3221,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SUPER CONNASSE
 DTSTART:20270123T180000Z
 DTEND:20270123T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G9pK@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES FOUS RIRES PRÉSENTE : SUPER CONNASSEMesdames\, mesdemoise
@@ -3812,7 +3240,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE PERE DE FLORIAN ZELLER
 DTSTART:20270123T193000Z
 DTEND:20270123T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMq0@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le Père de Florian ZellerPierre Arditti et Irène JacobOn n
@@ -3831,7 +3259,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 ON EST TOUS LE CON D'UN AUTRE
 DTSTART:20270123T200000Z
 DTEND:20270123T223000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G9p4@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES FOUS RIRES PRÉSENTE : ON EST TOUS LE CON D UN AUTRECe spe
@@ -3850,7 +3278,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 MADO FAIT SON CABARET - NOELLE PERNA
 DTSTART:20270124T163000Z
 DTEND:20270124T190000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7130A@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:En accord avec Philippe Delmas OrganisationN° Licence et cat
@@ -3869,7 +3297,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 3 - L'IMPRO FFF
 DTSTART:20270126T193000Z
 DTEND:20270126T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GbvP@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Tous les derniers mardis de chaque moisConçue par Cécile Gir
@@ -3888,7 +3316,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270127T180000Z
 DTEND:20270127T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCA@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3907,7 +3335,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LE JOURNAL D'EDOUARD BAER
 DTSTART:20270127T193000Z
 DTEND:20270127T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7j-@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Le Journal d’Edouard Baer Beaucoup de monde sur scène dans 
@@ -3926,7 +3354,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270128T180000Z
 DTEND:20270128T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCk@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3945,7 +3373,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 NTO
 DTSTART:20270128T190000Z
 DTEND:20270128T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uJ86@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:La SAS (Lic. 2-016649/3-016648) en accord avec WART présenteN
@@ -3959,7 +3387,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 AKIM OMIRI
 DTSTART:20270128T190000Z
 DTEND:20270128T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A7Ayo8@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Apparemment il faut écrire quelques mots pour vous donner env
@@ -3977,7 +3405,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270129T180000Z
 DTEND:20270129T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UC6@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -3996,7 +3424,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ALOÏSE SAUVAGE
 DTSTART:20270129T190000Z
 DTEND:20270129T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Iux@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Aloïse Sauvage est une enfant de la scène avant tout. Coméd
@@ -4015,7 +3443,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GALLOWSTREET
 DTSTART:20270129T190000Z
 DTEND:20270129T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u4e3@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LES ABATTOIRS PRESENTENT : GALLOWSTREETCuivres\, batterie et s
@@ -4034,7 +3462,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 VERINO
 DTSTART:20270129T190000Z
 DTEND:20270129T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uxOZ@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:INGLORIOUS PROD PRESENTE : VERINORODEOVerino explore une nouve
@@ -4053,7 +3481,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 DANS LE COULOIR
 DTSTART:20270129T193000Z
 DTEND:20270129T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7jJ@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:Dans le couloirComédie drôle et sensible aux dialogues morda
@@ -4072,7 +3500,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 L'ENFER C'EST BELLE MERE
 DTSTART:20270130T170000Z
 DTEND:20270130T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZ4f@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:LES FOUS RIRES PRÉSENTE : L ENFER C EST BELLE MEREMonique est
@@ -4091,7 +3519,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULIA MEVEL
 DTSTART:20270130T174500Z
 DTEND:20270130T201500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAxa@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:ESPACE GERSON PRESENTE : JULIA MEVELL’énergie pop d’une h
@@ -4110,7 +3538,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270130T180000Z
 DTEND:20270130T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCF@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -4129,7 +3557,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SAM QUEALY
 DTSTART:20270130T190000Z
 DTEND:20270130T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78oZF@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Le deuxième album de Sam Quealy\, JAWBREAKER\, tire son titre
@@ -4148,7 +3576,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SKIP THE USE
 DTSTART:20270130T190000Z
 DTEND:20270130T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GgG3@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Soyez parmi les premiers à réserver vos billetsPrévente Tic
@@ -4164,7 +3592,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 SACKO CAMARA
 DTSTART:20270130T190000Z
 DTEND:20270130T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ayo_@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:JUICY PRODUCTION (L2 L-D-2024-003084/ L3 L-D-2024-002527)en co
@@ -4180,7 +3608,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DAVE - DAVE - L'ANNIVERSAIRE
 DTSTART:20270131T143000Z
 DTEND:20270131T170000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ug4K@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Retrouvez le plus français des Néerlandais\, pour un moment 
@@ -4200,24 +3628,24 @@ BEGIN:VEVENT
 SUMMARY:🎤 ILYES DJADEL
 DTSTART:20270131T150000Z
 DTEND:20270131T173000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gp0Y@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:“apres le succès de son premier spectacle Ilyes débarque 
  “déjà” avec son nouveau spectacle.Seulement 27 ans et DÉJÀ beaucou
  p de choses à raconterRDv à partir du 24 septembre à paris et en tourn
  ée dans toute la france”\n\n🎟 Billetterie : https://www.ticketmaster
- .fr/fr/manifestation/ilyes-djadel-billet/idmanif/656188/idtier/18864121
+ .fr/fr/manifestation/ilyes-djadel-billet/idmanif/656188/idseance/4316930
 LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
 URL:https://www.ticketmaster.fr/fr/manifestation/ilyes-djadel-billet/idman
- if/656188/idtier/18864121
+ if/656188/idseance/4316930
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 MATCH D'IMPRO THEATRALE - LYON VS SUISSE - MATCH D'IMPROVISAT
  ION THEATRALE
 DTSTART:20270131T160000Z
 DTEND:20270131T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u87d@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:LILY VS LA SUISSE : LE CHOC DES TITANS DE L'IMPRO !L'heure de 
@@ -4236,7 +3664,7 @@ BEGIN:VEVENT
 SUMMARY:🎭 LA SOEUR DE JESUS CHRIST
 DTSTART:20270131T160000Z
 DTEND:20270131T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7jI@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:La Soeur de Jésus-Christ« La Sœur de Jésus-Christ »\, éc
@@ -4255,7 +3683,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JEAN-FRANCOIS PAUZE
 DTSTART:20270202T190000Z
 DTEND:20270202T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7k9F_@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « JEAN-FRANCOIS PAUZE » à LE TRANSBORDEUR (Villeurb
@@ -4271,7 +3699,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 FOREVER - TRIBUTE TO MICHAEL JACKSON - FOREVER
 DTSTART:20270202T190000Z
 DTEND:20270202T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-rZ7SnyZ1A7AdOJ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:FOREVER TRIBUTE TO MICHAEL JACKSONTHE BEST SHOW ABOUT THE KING
@@ -4290,7 +3718,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 DE QUOI JE ME MELE
 DTSTART:20270202T193000Z
 DTEND:20270202T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oAA9@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:Pour sauver leur mariage\, Marion et Mathieu ont une idée ori
@@ -4309,7 +3737,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 VALENTINA
 DTSTART:20270203T170000Z
 DTEND:20270203T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZo-@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:DAMIEN NOUGAREDE PRESENTE EN ACCORD AVEC BVCKSTAGE : VALENTINA
@@ -4328,7 +3756,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270203T180000Z
 DTEND:20270203T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UC8@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -4348,7 +3776,7 @@ SUMMARY:🎤 PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BA
  RRE
 DTSTART:20270203T190000Z
 DTEND:20270203T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZqo@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:MAKEBA\, MISKINE ET LA PROD PRÉSENTENT : PIERRE-EMMANUEL BARR
@@ -4366,7 +3794,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PIERRE ANTOINE DAMECOUR
 DTSTART:20270203T193000Z
 DTEND:20270203T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A786Z7@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:À la base\, sa mère voulait l’appeler Pierre\, son père A
@@ -4385,7 +3813,7 @@ SUMMARY:🎭 LA FOLLE JOURNEE OU LE MARIAGE DE FIGARO - LA FOLLE JOURNEE O
  U LE MARIAGE
 DTSTART:20270203T193000Z
 DTEND:20270203T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uMre@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:La folle journée ou le mariage de FigaroPhilippe TorretonLe c
@@ -4404,7 +3832,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 JULES ET MARCEL
 DTSTART:20270204T180000Z
 DTEND:20270204T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UCo@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
@@ -4424,7 +3852,7 @@ SUMMARY:🎤 PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BA
  RRE
 DTSTART:20270204T190000Z
 DTEND:20270204T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZq3@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:MAKEBA\, MISKINE ET LA PROD PRÉSENTENT : PIERRE-EMMANUEL BARR
@@ -4442,7 +3870,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 EMILY LOIZEAU   TOM BIRD
 DTSTART:20270204T193000Z
 DTEND:20270204T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C6fs@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Emily LoizeauSon premier album « L’autre bout du monde « e
@@ -4461,7 +3889,7 @@ BEGIN:VEVENT
 SUMMARY:🎤 PIERRE ANTOINE DAMECOUR
 DTSTART:20270204T193000Z
 DTEND:20270204T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A786ZA@agenda-lyon
 CATEGORIES:Stand-up / humour
 DESCRIPTION:À la base\, sa mère voulait l’appeler Pierre\, son père A
@@ -4480,7 +3908,7 @@ SUMMARY:🎭 LA FOLLE JOURNEE OU LE MARIAGE DE FIGARO - LA FOLLE JOURNEE O
  U LE MARIAGE
 DTSTART:20270204T193000Z
 DTEND:20270204T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7jw@agenda-lyon
 CATEGORIES:Théâtre
 DESCRIPTION:La folle journée ou le Mariage de FigaroLéna Bréban adapte 
@@ -4496,10 +3924,29 @@ URL:https://www.ticketmaster.fr/fr/manifestation/la-folle-journee-ou-le-ma
  riage-de-figaro-billet/idmanif/660863/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 JULES ET MARCEL
+DTSTART:20270205T180000Z
+DTEND:20270205T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78UC3@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
+ en l’histoire que va nous raconter ce personnage de Jean Destin\, au tra
+ vers de la correspondance entre Marcel Pagnol et Jules Raimu. Grâce à le
+ urs écrits intimes\, nous allons revivre avec eux les coulisses d’une a
+ mitié qui aura écrit les plus belles pages du théâtre et du cinéma du
+  20ème siècle. Avec une mise en scène imaginative\,…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/
+ idmanif/674984/idseance/4436392
+LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/id
+ manif/674984/idseance/4436392
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 EVA
 DTSTART:20270205T190000Z
 DTEND:20270205T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78A1Z@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Avec Summer Girl\, Eva signe son projet le plus libre et le pl
@@ -4517,7 +3964,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SHENG
 DTSTART:20270205T190000Z
 DTEND:20270205T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7of_P@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:SHENGFR - HyperpopQuelques jours seulement après l’annonce 
@@ -4536,7 +3983,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BOULEVARD DES AIRS
 DTSTART:20270205T190000Z
 DTEND:20270205T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uJPk@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Je rentre à la maisonUn concert qui fait lever les foules et 
@@ -4552,10 +3999,49 @@ URL:https://www.ticketmaster.fr/fr/manifestation/boulevard-des-airs-billet
  /idmanif/664948/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 PIERRE-EMMANUEL BARRE ET AYMERIC LOMPRET - PIERRE-EMMANUEL BA
+ RRE
+DTSTART:20270205T190000Z
+DTEND:20270205T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uZqK@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:MAKEBA\, MISKINE ET LA PROD PRÉSENTENT : PIERRE-EMMANUEL BARR
+ E ET AYMERIC LOMPRET UNE HEURE TRENTE Un spectacle d’Arsen\, Aymeric Lom
+ pret et Pierre-Emmanuel Barré.Aymeric Lompret et Pierre-Emmanuel Barré o
+ nt écrit le meilleur spectacle du monde.Mais ils ont oublié de sauvegard
+ er.Du coup\, ils ont écrit celui-là.\n\n🎟 Billetterie : https://www.t
+ icketmaster.fr/fr/manifestation/pierre-emmanuel-barre-et-aymeric-lompret-b
+ illet/idmanif/659898/idtier/18864121
+LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/pierre-emmanuel-barre-et-
+ aymeric-lompret-billet/idmanif/659898/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 NATHALIE BOITEL
+DTSTART:20270205T190000Z
+DTEND:20270205T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7Gyf6@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:LE COMPLEXE PRESENTE : NATHALIE BOITELElle est la bonne pote\,
+  la bonne mère\, la bonne collègue\, un peu toutes les femmes de ta vie 
+ en elle réunies. Mais parfois elle pète des câbles aussi.Avec un nature
+ l et une énergie entraînante\, Nathalie passe au crible nos comportement
+ s du quotidien\, qu’on soit au boulot\, en couple ou en famille. Elle pa
+ rlera d’elle\, de vous\, de nous\, de la vie… bref venez\,…\n\n🎟 
+ Billetterie : https://www.ticketmaster.fr/fr/manifestation/nathalie-boitel
+ -billet/idmanif/659540/idtier/18864121
+LOCATION:PALAIS MUTUALITE - SALLE EDOUARD HERRIOT\, 1 PLACE ANTONIN JUTARD
+ \, 69003\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/nathalie-boitel-billet/id
+ manif/659540/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 FLORENT MARCHET   MELISSENDE
 DTSTART:20270205T193000Z
 DTEND:20270205T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C6bA@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Florent MarchetChanteur à la présence singulière\, cultivan
@@ -4571,10 +4057,125 @@ URL:https://www.ticketmaster.fr/fr/manifestation/florent-marchet-melissend
  e-billet/idmanif/668244/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 PIERRE ANTOINE DAMECOUR
+DTSTART:20270205T193000Z
+DTEND:20270205T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A786Zk@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:À la base\, sa mère voulait l’appeler Pierre\, son père A
+ ntoine. À la base\, il voulait être champion olympique de ski de bosses
+ … et puis les croisés\, tu connais. À la base\, il rêvait de monter s
+ ur scène à 20 ans et comme il a eu la trouille (et un peu la flemme) il 
+ ne le fait qu’à 40.\n\n🎟 Billetterie : https://www.ticketmaster.fr/f
+ r/manifestation/pierre-antoine-damecour-billet/idmanif/671669/idseance/440
+ 7006
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/pierre-antoine-damecour-b
+ illet/idmanif/671669/idseance/4407006
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 LA FOLLE JOURNEE OU LE MARIAGE DE FIGARO - LA FOLLE JOURNEE O
+ U LE MARIAGE
+DTSTART:20270205T193000Z
+DTEND:20270205T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7u7jS@agenda-lyon
+CATEGORIES:Théâtre
+DESCRIPTION:La folle journée ou le Mariage de FigaroLéna Bréban adapte 
+ et met superbement en scène le célèbre texte de Beaumarchais « Le Mari
+ age de Figaro »\, porté par une distribution de haut vol et un immense P
+ hilippe Torreton.Figaro le valet veut épouser Suzanne la camériste\, mai
+ s le comte qui s’est lassé de la comtesse voudrait bien exercer sur Suz
+ anne le droit du cuissage qu’il vient pourtant à peine…\n\n🎟 Bille
+ tterie : https://www.ticketmaster.fr/fr/manifestation/la-folle-journee-ou-
+ le-mariage-de-figaro-billet/idmanif/660863/idtier/18864121
+LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
+URL:https://www.ticketmaster.fr/fr/manifestation/la-folle-journee-ou-le-ma
+ riage-de-figaro-billet/idmanif/660863/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 FAUT PAS POUSSER PAPY ET MAMY
+DTSTART:20270206T160000Z
+DTEND:20270206T183000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7GbZo@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:LES FOUS RIRES PRÉSENTE : FAUT PAS POUSSER PAPY ET MAMYOn est
+  des seniors mordant la vie à pleine dents (enfin celles qui nous restent
+  !)Venez rire avec nous !Mamy Ginette est drôle\, décalée\, joyeuse\, e
+ lle se sert de son expérience pour tout prendre à la dérision\, se rapp
+ eler les bons souvenirs tout en se régalant des nouvelles technologies\, 
+ il n’y a pas d'âge pour être influenceuse !Papy Marcel…\n\n🎟 Bill
+ etterie : https://www.ticketmaster.fr/fr/manifestation/faut-pas-pousser-pa
+ py-et-mamy-billet/idmanif/656579/idtier/18864121
+LOCATION:SALLE PAUL GARCIN\, 7 IMPASSE FLESSELLES\, 69001\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/faut-pas-pousser-papy-et-
+ mamy-billet/idmanif/656579/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 L'EVADATION DE LA TOUR FATALE ENFLAMMEE
+DTSTART:20270206T174500Z
+DTEND:20270206T201500Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7o0oe@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:“Die Hard” à côté c’est une comédie romantique !Dans
+  la grande tour TV \, un entretien d’embauche tourne au cauchemar lorsqu
+ ’un groupe de braqueurs fait irruption\, déterminé à s’emparer d’
+ un mystérieux coffre caché dans l’immeuble. Coincés à l’intérieur
+ \, Tom un technicien de surface\, Benjamin le PDG\, et Emma\, une candidat
+ e\, doivent unir leurs forces pour échapper à cette prise d’otages.Cet
+ te…\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/l
+ -evadation-de-la-tour-fatale-enflammee-billet/idmanif/679750/idseance/4464
+ 442
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/l-evadation-de-la-tour-fa
+ tale-enflammee-billet/idmanif/679750/idseance/4464442
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 JULES ET MARCEL
+DTSTART:20270206T180000Z
+DTEND:20270206T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78UC4@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
+ en l’histoire que va nous raconter ce personnage de Jean Destin\, au tra
+ vers de la correspondance entre Marcel Pagnol et Jules Raimu. Grâce à le
+ urs écrits intimes\, nous allons revivre avec eux les coulisses d’une a
+ mitié qui aura écrit les plus belles pages du théâtre et du cinéma du
+  20ème siècle. Avec une mise en scène imaginative\,…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/
+ idmanif/674984/idseance/4436395
+LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/id
+ manif/674984/idseance/4436395
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 2 H DE BONHEUR POUR 30 ANS D'EMMERDES
+DTSTART:20270206T180000Z
+DTEND:20270206T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7GbZ3@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:LES FOUS RIRES PRÉSENTE : 2 H DE BONHEUR POUR 30 ANS D EMMERD
+ ESça y’est c’est décidé ils vont se marier ! L’amour partagé ent
+ re deux âmes sœurs.Une vie de bonheur les attend… Enfin presque !C’e
+ st vrai que le mariage fût merveilleux\, avant que la vie normale reprenn
+ e ses droits. La vie normale et son lot d’emmerdes !Avec le recul ce fut
+  2h de bonheur… Pour 30 ans d’emmerdes !Une comédie…\n\n🎟 Billet
+ terie : https://www.ticketmaster.fr/fr/manifestation/2-h-de-bonheur-pour-3
+ 0-ans-d-emmerdes-billet/idmanif/656580/idtier/18864121
+LOCATION:SALLE PAUL GARCIN\, 7 IMPASSE FLESSELLES\, 69001\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/2-h-de-bonheur-pour-30-an
+ s-d-emmerdes-billet/idmanif/656580/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 NOE PRESZOW   NACH   LISA CLAUDIE
 DTSTART:20270206T190000Z
 DTEND:20270206T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C6b6@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Noé PreszowEn deux albums studio et un album live\, le bruxel
@@ -4590,10 +4191,84 @@ URL:https://www.ticketmaster.fr/fr/manifestation/noe-preszow-nach-lisa-cla
  udie-billet/idmanif/668247/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 ARNAUD DEMANCHE
+DTSTART:20270206T190000Z
+DTEND:20270206T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7FS34@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:Alors qu'il est anorexique\, une femme lui lance lors son prem
+ ier rendez-vous amoureux :« Les mecs qui ont l’air de sortir d’Auschw
+ itz\, je peux pas. »25 ans plus tard\, Arnaud Demanche en a fait un spect
+ acle.Dans « Beaux Tout Nus »\, il s’attaque avec son humour corrosif 
+ à notre obsession de l’apparence : complexes\, séduction\, réseaux so
+ ciaux\, chirurgie esthétique\, masculinisme...Comment s’aimer…\n\n
+ 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/arnaud-dem
+ anche-billet/idmanif/644786/idtier/18864121
+LOCATION:PALAIS MUTUALITE - SALLE EDOUARD HERRIOT\, 1 PLACE ANTONIN JUTARD
+ \, 69003\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/arnaud-demanche-billet/id
+ manif/644786/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 MAESTRISSIMO
+DTSTART:20270206T193000Z
+DTEND:20270206T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7CK_s@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:« Maestrissimo » est un spectacle hilarant pour tout public
+ \, interprété avec brio par un quatuor inégalable\, qui vous transporte
+ ra dans un univers surprenant entre musique classique\, rock et pop.\n\n
+ 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/maestrissi
+ mo-billet/idmanif/669807/idseance/4393671
+LOCATION:ESPACE JEAN GABIN - CHAPONNAY\, RUE DU STADE\, 69970\, Chaponnay
+URL:https://www.ticketmaster.fr/fr/manifestation/maestrissimo-billet/idman
+ if/669807/idseance/4393671
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 PIERRE ANTOINE DAMECOUR
+DTSTART:20270206T201500Z
+DTEND:20270206T224500Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A786Z6@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:À la base\, sa mère voulait l’appeler Pierre\, son père A
+ ntoine. À la base\, il voulait être champion olympique de ski de bosses
+ … et puis les croisés\, tu connais. À la base\, il rêvait de monter s
+ ur scène à 20 ans et comme il a eu la trouille (et un peu la flemme) il 
+ ne le fait qu’à 40.\n\n🎟 Billetterie : https://www.ticketmaster.fr/f
+ r/manifestation/pierre-antoine-damecour-billet/idmanif/671669/idseance/440
+ 7007
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/pierre-antoine-damecour-b
+ illet/idmanif/671669/idseance/4407007
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 SI J'AVAIS UN MARTEAU
+DTSTART:20270207T143000Z
+DTEND:20270207T170000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7C8ro@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:À 18 ans\, Arnaud a fui sa famille et son père\, ancien sosi
+ e de Claude François\, qui le forçait à devenir « Mini Clo-Clo ». Ré
+ fugié à Paris\, il dirige une petite société de cosmétiques financée
+  par sa fiancée Catherine\, tout en entretenant une liaison avec Olivia\,
+  sa principale cliente. Mais lorsque Catherine doit rentrer et qu’Olivia
+  veut s’installer chez lui\, tout dérape.Entre l’arrivée…\n\n🎟 
+ Billetterie : https://www.ticketmaster.fr/fr/manifestation/si-j-avais-un-m
+ arteau-billet/idmanif/669087/idtier/18864121
+LOCATION:CENTRE CULTUREL L'ODYSSEE\, 3 ALLEE DE L'ODYSSEE\, 69330\, Pusign
+ an
+URL:https://www.ticketmaster.fr/fr/manifestation/si-j-avais-un-marteau-bil
+ let/idmanif/669087/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 BAZAR CIRCUS
 DTSTART:20270207T150000Z
 DTEND:20270207T173000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7re@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Bazar CircusRien ne va plus au Bazar Circus !Adapté d’un al
@@ -4609,10 +4284,29 @@ URL:https://www.ticketmaster.fr/fr/manifestation/bazar-circus-billet/idman
  if/660869/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎭 MARIUS
+DTSTART:20270207T150000Z
+DTEND:20270207T173000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78xpK@agenda-lyon
+CATEGORIES:Théâtre
+DESCRIPTION:Par la compagnie BiagniniGenre : théâtreDurée : 2h30 (avec 
+ entracte)Dès 10 ansDistribution : Frédéric Achard\, Christiane Conil\, 
+ Julien Bodet\, Patritsia Koeva\, Patrick Mazzone\, Fabien Rouman\, Pierre 
+ BlainMise en scène : Frédéric AchardAssistante metteur en scène : Fabi
+ enne ColombetAlors que la savoureuse pièce de l’académicien a connu le
+  succès au théâtre puis au cinéma\, Frédéric Achard et la Cie…\n\n
+ 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/marius-bil
+ let/idmanif/672698/idseance/4422593
+LOCATION:ESPACE JEAN POPEREN\, 135 RUE DE LA RÉPUBLIQUE\, 69330\, Meyzieu
+URL:https://www.ticketmaster.fr/fr/manifestation/marius-billet/idmanif/672
+ 698/idseance/4422593
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 FUNKY SOUL FAMILY
 DTSTART:20270207T160000Z
 DTEND:20270207T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78I3f@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Sous la direction artistique de « The 100 Voices of Gospel \,
@@ -4631,7 +4325,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 NAÏKA
 DTSTART:20270207T190000Z
 DTEND:20270207T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78E4s@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « NAÏKA » à LE TRANSBORDEUR (Villeurbanne). Genre 
@@ -4646,7 +4340,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LEE FIELDS
 DTSTART:20270209T190000Z
 DTEND:20270209T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78ZJF@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:La soul émane de Lee Fields avec une liberté et une généro
@@ -4662,10 +4356,67 @@ URL:https://www.ticketmaster.fr/fr/manifestation/lee-fields-billet/idmanif
  /670733/idseance/4400988
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 DE QUOI JE ME MELE
+DTSTART:20270209T193000Z
+DTEND:20270209T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7oAAb@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:Pour sauver leur mariage\, Marion et Mathieu ont une idée ori
+ ginale : revivre dans les moindres détails le week-end où ils sont tomb
+ és amoureux.Pour cela ils louent la maison dans laquelle ils s’étaient
+  rencontrés\, mais en arrivant ils découvrent qu’elle est déjà occup
+ ée par Pierre\, écrivain dépressif venu s’isoler pour écrire un livr
+ e sur les bienfaits du divorce.Contraints et forcés de…\n\n🎟 Billett
+ erie : https://www.ticketmaster.fr/fr/manifestation/de-quoi-je-me-mele-bil
+ let/idmanif/676787/idseance/4445158
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/de-quoi-je-me-mele-billet
+ /idmanif/676787/idseance/4445158
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 LE JEU DE L'AMOUR ET DU HASARD
+DTSTART:20270209T193000Z
+DTEND:20270209T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uape@agenda-lyon
+CATEGORIES:Théâtre
+DESCRIPTION:Le jeu de l'amour et du hasardLe Collectif L’Émeute propose
+  une relecture moderne et relevée de l’intemporelle pièce de Marivaux 
+ « Le jeu de l’amour et du hasard »\, avec une superbe troupe au platea
+ u.Pour sonder la sincérité de Dorante\, qu’on lui destine sans l’avo
+ ir jamais rencontré\, Silvia échange son habit avec sa servante Lisette.
+  Ce qu’elle ignore\, c’est que son prétendant a recours au même…\n
+ \n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-jeu-d
+ e-l-amour-et-du-hasard-billet/idmanif/661108/idtier/18864121
+LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
+URL:https://www.ticketmaster.fr/fr/manifestation/le-jeu-de-l-amour-et-du-h
+ asard-billet/idmanif/661108/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 JULES ET MARCEL
+DTSTART:20270210T180000Z
+DTEND:20270210T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78UCp@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
+ en l’histoire que va nous raconter ce personnage de Jean Destin\, au tra
+ vers de la correspondance entre Marcel Pagnol et Jules Raimu. Grâce à le
+ urs écrits intimes\, nous allons revivre avec eux les coulisses d’une a
+ mitié qui aura écrit les plus belles pages du théâtre et du cinéma du
+  20ème siècle. Avec une mise en scène imaginative\,…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/
+ idmanif/674984/idseance/4436396
+LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/id
+ manif/674984/idseance/4436396
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 CLASH ROCK - DE SCHUBERT A NIRVANA
 DTSTART:20270210T190000Z
 DTEND:20270210T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GxFe@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Mediatone (Lic.29194980 et 29205104) & CLASH présententCLASH 
@@ -4677,10 +4428,174 @@ URL:https://www.ticketmaster.fr/fr/manifestation/clash-rock-de-schubert-a-
  nirvana-billet/idmanif/657560/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 NAWELL MADANI
+DTSTART:20270210T190000Z
+DTEND:20270210T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7aNqw@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:Entre charge mentale\, notoriété et tentation du botox\, Naw
+ ell revient plus mature que jamais pour son nouveau spectacle ! À une ép
+ oque où tout va trop vite\, cette touche-à-tout prend le temps de nous p
+ artager avec franchise et esprit les aléas de son quotidien. De ses défi
+ s.\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/nawe
+ ll-madani-billet/idmanif/648748/idseance/4263772
+LOCATION:HALLE TONY GARNIER\, 20 PLACE DOCTEURS MERIEUX\, 69007\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/nawell-madani-billet/idma
+ nif/648748/idseance/4263772
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 STEPHANIE MACHART
+DTSTART:20270210T193000Z
+DTEND:20270210T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uJ14@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:ESPACE GERSON PRESENTE : STEPHANIE MACHARTStéphanie Machart v
+ it à 300 à l’heure entre deux mondes : le jour\, elle est DRH \; le so
+ ir\, humoriste.Un pied dans l’entreprise\, l’autre sur scène\, elle t
+ ransforme ce grand écart en source d’inspiration et d’autodérision. 
+ Dans ces deux vies\, un fil rouge : bosser\, aimer\, faire rire.Ce spectac
+ le\, c’est le reflet de cet entre-deux. Son véhicule\, c’est la…\n
+ \n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/stephani
+ e-machart-billet/idmanif/664731/idtier/18864121
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/stephanie-machart-billet/
+ idmanif/664731/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 4211 KM
+DTSTART:20270210T193000Z
+DTEND:20270210T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uMrd@agenda-lyon
+CATEGORIES:Théâtre
+DESCRIPTION:Aïla Navidi - Cie Nouveau JourSacré aux Molières\, ce réci
+ t explore l'exil iranien entre quête d'identité et espoir d'un retour.«
+  Quand mes parents ont fui l’Iran nous pensions que c’était pour 6 mo
+ is… Cela fait 35 ans. » Pour Aïla Navidi\, autrice\, actrice et metteu
+ se en scène franco iranienne née à Paris\, raconter le parcours de réf
+ ugiés politiques de ses parents s’est imposé comme une évidence\,…
+ \n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/4211-k
+ m-billet/idmanif/666625/idtier/18864121
+LOCATION:LE TOBOGGAN\, 14 AV JEAN MACÉ\, 69150\, Decines Charpieu
+URL:https://www.ticketmaster.fr/fr/manifestation/4211-km-billet/idmanif/66
+ 6625/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 JULES ET MARCEL
+DTSTART:20270211T180000Z
+DTEND:20270211T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78UC9@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
+ en l’histoire que va nous raconter ce personnage de Jean Destin\, au tra
+ vers de la correspondance entre Marcel Pagnol et Jules Raimu. Grâce à le
+ urs écrits intimes\, nous allons revivre avec eux les coulisses d’une a
+ mitié qui aura écrit les plus belles pages du théâtre et du cinéma du
+  20ème siècle. Avec une mise en scène imaginative\,…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/
+ idmanif/674984/idseance/4436397
+LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/id
+ manif/674984/idseance/4436397
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 AKIM OMIRI
+DTSTART:20270211T190000Z
+DTEND:20270211T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7GyjM@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:Apparemment il faut écrire quelques mots pour vous donner env
+ ie de venir :Faisons simple\, ce nouveau spectacle a été rodé dans les 
+ meilleurs comedy club de Paris. Il n'est pas seulement engagé mais il est
+  surtout très drôle ! Venez vérifier par vous même \;) Il a fait du ri
+ re une arme puissante pour informer et conscientiser son public.\n\n🎟 B
+ illetterie : https://www.ticketmaster.fr/fr/manifestation/akim-omiri-bille
+ t/idmanif/659591/idtier/18864121
+LOCATION:BOURSE DU TRAVAIL\, 205\, PLACE GUICHARD\, 69003\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/akim-omiri-billet/idmanif
+ /659591/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 FELIX JUNIER
+DTSTART:20270211T190000Z
+DTEND:20270211T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7ayGo@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:Stand-up / humour « FELIX JUNIER » à SALLE VICTOR HUGO (Lyo
+ n). Genre : Comedy / Comedy. Réservation via le lien de billetterie ci-de
+ ssous.\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/
+ felix-junier-billet/idmanif/650431/idtier/18864121
+LOCATION:SALLE VICTOR HUGO\, 33 RUE BOSSUET\, 69006\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/felix-junier-billet/idman
+ if/650431/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 STEPHANIE MACHART
+DTSTART:20270211T193000Z
+DTEND:20270211T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uJ1p@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:ESPACE GERSON PRESENTE : STEPHANIE MACHARTStéphanie Machart v
+ it à 300 à l’heure entre deux mondes : le jour\, elle est DRH \; le so
+ ir\, humoriste.Un pied dans l’entreprise\, l’autre sur scène\, elle t
+ ransforme ce grand écart en source d’inspiration et d’autodérision. 
+ Dans ces deux vies\, un fil rouge : bosser\, aimer\, faire rire.Ce spectac
+ le\, c’est le reflet de cet entre-deux. Son véhicule\, c’est la…\n
+ \n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/stephani
+ e-machart-billet/idmanif/664731/idtier/18864121
+LOCATION:ESPACE GERSON\, 1 PLACE GERSON\, 69005\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/stephanie-machart-billet/
+ idmanif/664731/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 4211 kM
+DTSTART:20270211T193000Z
+DTEND:20270211T220000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uapd@agenda-lyon
+CATEGORIES:Théâtre
+DESCRIPTION:4211 kmEcrit et mis en scène par Aïla Navidi\, « 4211 km »
+  est un véritable bijou théâtral\, réflexion profonde sur le déracine
+ ment\, l’héritage et l’identité\, interprété par des comédiens sa
+ isissants.« 4211 km » c’est la distance entre Paris et Téhéran\, cet
+ te même distance parcourue par Mina et Fereydoun venus se réfugier en Fr
+ ance après une révolution qu’on leur a volée. Yalda leur fille\, née
+  à…\n\n🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/
+ 4211-km-billet/idmanif/661109/idtier/18864121
+LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
+URL:https://www.ticketmaster.fr/fr/manifestation/4211-km-billet/idmanif/66
+ 1109/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎤 JULES ET MARCEL
+DTSTART:20270212T180000Z
+DTEND:20270212T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A78UC_@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:DESTINÉS\, ils étaient tous les deux destinés… C’est bi
+ en l’histoire que va nous raconter ce personnage de Jean Destin\, au tra
+ vers de la correspondance entre Marcel Pagnol et Jules Raimu. Grâce à le
+ urs écrits intimes\, nous allons revivre avec eux les coulisses d’une a
+ mitié qui aura écrit les plus belles pages du théâtre et du cinéma du
+  20ème siècle. Avec une mise en scène imaginative\,…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/
+ idmanif/674984/idseance/4436399
+LOCATION:THEATRE COMEDIE ODEON\, 6\, RUE GROLEE\, 69002\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/jules-et-marcel-billet/id
+ manif/674984/idseance/4436399
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 PLEASE
 DTSTART:20270212T183000Z
 DTEND:20270212T210000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ag0I@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « PLEASE » à LA MARQUISE (Lyon). Genre : Rock / Pop
@@ -4692,10 +4607,29 @@ URL:https://www.ticketmaster.fr/fr/manifestation/please-billet/idmanif/649
  687/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎤 LISA PERRIO
+DTSTART:20270212T190000Z
+DTEND:20270212T213000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7uI8a@agenda-lyon
+CATEGORIES:Stand-up / humour
+DESCRIPTION:LISA PERRIOC’est compliqué je t’expliqueraiDans ce seule-
+ en-scène co-écrit avec Florian Nardone\, Lisa donne vie aux personnages 
+ qu’elle croise au fil de sa journée : Kim la directrice artistique\, mi
+ sogyne et misandre\, Marc le gynécologue frustré de ne pas vivre sa pass
+ ion du théâtre\, Candice la coach sportive qui n’existe qu’au traver
+ s du regard des hommes… À travers eux\, Lisa s’amuse de nos…\n\n
+ 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/lisa-perri
+ o-billet/idmanif/665153/idtier/18864121
+LOCATION:SALLE VICTOR HUGO\, 33 RUE BOSSUET\, 69006\, Lyon
+URL:https://www.ticketmaster.fr/fr/manifestation/lisa-perrio-billet/idmani
+ f/665153/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 JEANJASS
 DTSTART:20270217T190000Z
 DTEND:20270217T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZGo@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:HIGH-LO présente : JEANJASS- Les mineurs de moins de 16 ans d
@@ -4714,7 +4648,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LEWIS OFMAN
 DTSTART:20270219T180000Z
 DTEND:20270219T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7udAw@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « LEWIS OFMAN » à LE SUCRE (Lyon). Genre : Dance/El
@@ -4729,7 +4663,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 AUPINARD
 DTSTART:20270219T190000Z
 DTEND:20270219T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A788fs@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:AUPINARDFR – Bossa Nova / R&BBienvenue dans le spleen social
@@ -4748,7 +4682,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LILA-MAY
 DTSTART:20270221T180000Z
 DTEND:20270221T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ooF4@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Jeune artiste française en pleine ascension\, Lila-May affirm
@@ -4767,7 +4701,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 EZRA COLLECTIVE
 DTSTART:20270223T190000Z
 DTEND:20270223T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Ck4f@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Here Because Of Hope est l'album le plus ambitieux et le plus 
@@ -4786,7 +4720,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LIO
 DTSTART:20270224T190000Z
 DTEND:20270224T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uK-4@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:RPO PRÉSENTE : LIORévélée par son single incontournable Ba
@@ -4805,7 +4739,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 INO CASABLANCA
 DTSTART:20270225T190000Z
 DTEND:20270225T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7okZk@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Ino Casablanca continue la fête avec EXTASIAAAAA\, un nouvel 
@@ -4824,7 +4758,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 POMME
 DTSTART:20270225T190000Z
 DTEND:20270225T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78P4f@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « POMME » à RADIANT - BELLEVUE (Caluire Et Cuire). 
@@ -4839,7 +4773,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PEACHES
 DTSTART:20270226T190000Z
 DTEND:20270226T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oaPe@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Quelques mois après avoir fait danser et transpirer l'hexagon
@@ -4858,7 +4792,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PAOLO.
 DTSTART:20270227T183000Z
 DTEND:20270227T210000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_a7@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LA SAS PRÉSENTE : PAOLO.À seulement 23 ans\, Paolo possède 
@@ -4875,7 +4809,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 HATIK
 DTSTART:20270227T190000Z
 DTEND:20270227T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ZgOP@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:« En raison du retard pris sur la production des nouveaux mor
@@ -4894,7 +4828,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MAKALA
 DTSTART:20270304T190000Z
 DTEND:20270304T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o-A-@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « MAKALA » à LE TRANSBORDEUR (Villeurbanne). Genre 
@@ -4909,7 +4843,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MARINE
 DTSTART:20270305T190000Z
 DTEND:20270305T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Fgj9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « MARINE » à HALLE TONY GARNIER (Lyon). Genre : Cha
@@ -4924,7 +4858,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ANDRE MANOUKIAN
 DTSTART:20270305T193000Z
 DTEND:20270305T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uM-o@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:La SultaneEntre mémoire et métissage\, un hommage aux femmes
@@ -4941,7 +4875,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 TYPHEE
 DTSTART:20270306T190000Z
 DTEND:20270306T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A780qp@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Grand gagnant de la nouvelle saison de Nouvelle École\, TYPHE
@@ -4958,7 +4892,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LES ANNEES 80\, LA TOURNEE
 DTSTART:20270306T190000Z
 DTEND:20270306T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FwPM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Hugues Gentelet & 20h40 Productions présententLes Années 80
@@ -4977,7 +4911,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PRESTATION STARSEED'Z
 DTSTART:20270307T170000Z
 DTEND:20270307T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oaP3@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « PRESTATION STARSEED'Z » à CLUB TRANSBO (Villeurba
@@ -4992,7 +4926,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 STARSEED'Z
 DTSTART:20270307T170000Z
 DTEND:20270307T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oab7@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:STARSEED’Z – ECLIPSE TOUR Léa\, Kalee\, Kanya et Nana for
@@ -5011,7 +4945,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MARC LAVOINE
 DTSTART:20270308T190000Z
 DTEND:20270308T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78eG_@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Après un premier volet de la tournée Dans la peau en 2021\, 
@@ -5030,7 +4964,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BERTRAND BELIN
 DTSTART:20270309T183000Z
 DTEND:20270309T210000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uf_y@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:W SPECTACLE PRÉSENTE : BERTRAND BELINÇa commence par un pont
@@ -5048,7 +4982,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JEANNE
 DTSTART:20270309T190000Z
 DTEND:20270309T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78A0s@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Jeanne a conquis le public avec Respire fort devenu un vérita
@@ -5065,7 +4999,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 THEA
 DTSTART:20270311T183000Z
 DTEND:20270311T210000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZGf@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:W LIVE PRÉSENTE : THEAFin août 2025\, THÉA revient avec un 
@@ -5084,7 +5018,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 KEMMLER
 DTSTART:20270311T190000Z
 DTEND:20270311T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ugfg@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:KEMMLER FR – Rap Après le triomphe de lapremière partie de
@@ -5100,10 +5034,10 @@ URL:https://www.ticketmaster.fr/fr/manifestation/kemmler-billet/idmanif/66
  6136/idtier/18864121
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 PLANÈTE BOUM BOUM   EESAH YASUKE
+SUMMARY:🎵 EESAH YASUKE  PLANÈTE BOUM BOUM
 DTSTART:20270312T184500Z
 DTEND:20270312T211500Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oI7k@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:PLANÈTE BOUM BOUMFR - Electro militante / Teuf de manifIssu d
@@ -5112,17 +5046,17 @@ DESCRIPTION:PLANÈTE BOUM BOUMFR - Electro militante / Teuf de manifIssu d
  aites début 2023\, autour de l’animation d’un cortège festif rassemb
  lant associations\, syndicats et citoyen·nes. Ses slogans et ses chants e
  ntonnés sur des beats techno ont été rendus viraux par la…\n\n🎟 Bi
- lletterie : https://www.ticketmaster.fr/fr/manifestation/planete-boum-boum
- -eesah-yasuke-billet/idmanif/680459/idseance/4468106
+ lletterie : https://www.ticketmaster.fr/fr/manifestation/eesah-yasuke-plan
+ ete-boum-boum-billet/idmanif/680459/idseance/4468106
 LOCATION:LE SUCRE\, 50 QUAI RAMBAUD\, 69002\, Lyon
-URL:https://www.ticketmaster.fr/fr/manifestation/planete-boum-boum-eesah-y
- asuke-billet/idmanif/680459/idseance/4468106
+URL:https://www.ticketmaster.fr/fr/manifestation/eesah-yasuke-planete-boum
+ -boum-billet/idmanif/680459/idseance/4468106
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎵 THE WARNING
 DTSTART:20270312T190000Z
 DTEND:20270312T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78K-M@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Les membres du groupe The Warning ont grandi en composant des 
@@ -5141,7 +5075,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DEBOUT SUR LE ZINC
 DTSTART:20270312T190000Z
 DTEND:20270312T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78VqP@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Debout sur le Zinc célèbre plus de trente ans de scène\, d
@@ -5160,7 +5094,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SYLVIE VARTAN
 DTSTART:20270314T160000Z
 DTEND:20270314T183000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C8uk@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Ma vie en chansons\, avec vous…Après le succès de sa maste
@@ -5179,7 +5113,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 SINCLAIR
 DTSTART:20270314T183000Z
 DTEND:20270314T210000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GSoN@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:En 2026 une nouvelle ère s’annonce pour Sinclair\, plus lum
@@ -5198,7 +5132,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BERNARD LAVILLIERS
 DTSTART:20270317T190000Z
 DTEND:20270317T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A71vvx@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:BERNARD LAVILLIERSTOUR 2027Bernard Lavilliers est de retour su
@@ -5217,7 +5151,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 EMEL - EMEL / VOIX D'AUTRES CONTINENTS
 DTSTART:20270317T190000Z
 DTEND:20270317T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C7b7@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Emel\, artiste et productrice américano-tunisienne\, s’est 
@@ -5236,7 +5170,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 AYRON JONES
 DTSTART:20270318T190000Z
 DTEND:20270318T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Gpb7@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:ELDORADO PRESENTE EN ACCORD AVEC GERARD DROUOT PRODUCTIONS : A
@@ -5255,7 +5189,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MAJOR-MORAN - MAJOR-MORAN / VOIX D'AUTRES CONTINENTS
 DTSTART:20270318T190000Z
 DTEND:20270318T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C7bF@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Catherine Major et Jeff Moran sont tous deux lauréats de prix
@@ -5274,7 +5208,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DIE ÄRZTE
 DTSTART:20270319T190000Z
 DTEND:20270319T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ooFZ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « DIE ÄRZTE » à LE TRANSBORDEUR (Villeurbanne). Ge
@@ -5289,7 +5223,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 HIGH FADE
 DTSTART:20270319T190000Z
 DTEND:20270319T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78IAv@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Le trio Funk/Rock High Fade – composé du fondateur Harry Va
@@ -5308,7 +5242,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ABBA GOLD THE CONCERT SHOW
 DTSTART:20270319T190000Z
 DTEND:20270319T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7axF_@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:ABBA GOLD – the concert show revient en 2026-27 avec un spec
@@ -5327,7 +5261,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ADAM EL MOUNA - BORDUAS - ADAM EL MOUNA ET BORDUAS
 DTSTART:20270319T190000Z
 DTEND:20270319T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C7b4@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Adam El MounaDemi-finaliste de « La Voix »\, cet auteur-comp
@@ -5346,7 +5280,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 OLDELAF
 DTSTART:20270319T193000Z
 DTEND:20270319T220000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GxaZ@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Oldelaf revient dans une formule inédite : seul en scène\, m
@@ -5365,7 +5299,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 500 VOIX POUR JOHNNY
 DTSTART:20270320T190000Z
 DTEND:20270320T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A71pqM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Dix ans après sa disparition\, la légende du rock français 
@@ -5384,7 +5318,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PARIS COMBO - PARIS COMBO / VOIX D'AUTRES CONTINENTS
 DTSTART:20270320T190000Z
 DTEND:20270320T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C7b9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Paris Combo et ses invité.es rendent hommage à leur embléma
@@ -5403,7 +5337,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 THE U2 EXPERIENCE
 DTSTART:20270321T163000Z
 DTEND:20270321T190000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7FsAI@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Indigo Productions\, L'Autre solution et LDC en accord avec Sh
@@ -5421,7 +5355,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ADELE CASTILLON
 DTSTART:20270325T190000Z
 DTEND:20270325T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_7I@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:LDC en accord avec Agapè PrésenteA 24 ans\, malgré cette je
@@ -5440,7 +5374,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LOIC NOTTET
 DTSTART:20270325T190000Z
 DTEND:20270325T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78wb9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « LOIC NOTTET » à RADIANT - BELLEVUE (Caluire Et Cu
@@ -5455,7 +5389,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 IL CELLO
 DTSTART:20270326T190000Z
 DTEND:20270326T213000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78wb6@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « IL CELLO » à BOURSE DU TRAVAIL (Lyon). Genre : Ch
@@ -5470,7 +5404,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LOREENA MCKENNITT
 DTSTART:20270327T180000Z
 DTEND:20270327T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_AM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « LOREENA MCKENNITT » à BOURSE DU TRAVAIL (Lyon). G
@@ -5485,7 +5419,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JULIEN DASSIN CHANTE JOE DASSIN
 DTSTART:20270328T150000Z
 DTEND:20270328T173000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ugf3@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Julien Dassin revisite avec sincérité et émotion les classi
@@ -5504,7 +5438,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DANYL
 DTSTART:20270330T180000Z
 DTEND:20270330T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Y_z@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Autodidacte\, Danyl a commencé très tôt les productions pou
@@ -5521,7 +5455,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MPL
 DTSTART:20270330T180000Z
 DTEND:20270330T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u8F9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:MPLGalvanisante et fédératrice\, saine et progressive : la d
@@ -5540,7 +5474,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JAHNERATION
 DTSTART:20270401T180000Z
 DTEND:20270401T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7upP0@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:JAHNERATIONFR – ReggaeLe duo parisien Jahneration formé par
@@ -5559,7 +5493,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 200 VOIX POUR GOLDMAN
 DTSTART:20270401T180000Z
 DTEND:20270401T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7avFw@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Le spectacle initialement prévu le mercredi 24 mars 2027 est 
@@ -5578,7 +5512,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ISAAC DELUSION
 DTSTART:20270402T180000Z
 DTEND:20270402T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C3Ap@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Né en 2012\, Isaac Delusion s’est peu à peu affirmé comme
@@ -5597,7 +5531,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JOHNNY MAFIA
 DTSTART:20270403T180000Z
 DTEND:20270403T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o-1K@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Johnny Mafia\, le groupe originaire de Sens\, la capitale du M
@@ -5616,7 +5550,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 JUSTENIELS
 DTSTART:20270403T180000Z
 DTEND:20270403T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78z-U@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:JUSTENIELS transforme son hypersensibilité en chansons intime
@@ -5635,7 +5569,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PATRICK FIORI
 DTSTART:20270403T180000Z
 DTEND:20270403T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7F3_3@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:SUD CONCERTS PRESENTE EN ACCORD AVEC LABEL LUNE PRODUCTIONS : 
@@ -5650,7 +5584,7 @@ SUMMARY:🎵 PETER HOOK & THE LIGHT - PETER HOOK & THE LIGHT : A Joy Divis
  ion
 DTSTART:20270404T170000Z
 DTEND:20270404T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78e0Y@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:PETER HOOK & THE LIGHT annoncent une tournée française au pr
@@ -5669,7 +5603,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 RODRIGO Y GABRIELA
 DTSTART:20270405T180000Z
 DTEND:20270405T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u9pf@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:UNI-T PRESENTE : RODRIGO Y GABRIELALe duo de guitaristes mexic
@@ -5688,7 +5622,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 VILLAGERS OF IOANNINA CITY
 DTSTART:20270406T180000Z
 DTEND:20270406T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oA8d@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:VILLAGERS OF IOANNINA CITYGR - Stoner Folk rock Ancrés au plu
@@ -5707,7 +5641,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ORIA
 DTSTART:20270407T180000Z
 DTEND:20270407T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78Ibs@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Oria\, la révélation pop francophone de la rentrée aux plus
@@ -5726,7 +5660,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 VACRA
 DTSTART:20270409T180000Z
 DTEND:20270409T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oPFd@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Vacra est un artiste français mystérieux\, révélé en 2021
@@ -5745,7 +5679,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LA SYMPHONIE FANTASTIQUE - OSYRA
 DTSTART:20270411T150000Z
 DTEND:20270411T173000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uzF8@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Symphonie Fantastique de BerliozOSYRA - Laurent PillotUne symp
@@ -5764,7 +5698,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 HAEVN
 DTSTART:20270413T180000Z
 DTEND:20270413T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o7-A@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « HAEVN » à RADIANT - BELLEVUE (Caluire Et Cuire). 
@@ -5779,7 +5713,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 NIRO
 DTSTART:20270414T180000Z
 DTEND:20270414T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oPqd@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Né à Orléans en 1987 et ayant grandi à Blois\, Niro s’im
@@ -5798,7 +5732,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 WARHAUS
 DTSTART:20270415T180000Z
 DTEND:20270415T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78K44@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Warhaus – The Donkey (live bio)Warhaus\, le projet solo de M
@@ -5817,7 +5751,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MOSIMANN
 DTSTART:20270416T180000Z
 DTEND:20270416T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78vZM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Mosimann s’impose aujourd’hui comme l’un des artistesél
@@ -5834,7 +5768,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LES FATALS PICARDS
 DTSTART:20270417T180000Z
 DTEND:20270417T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7Fka9@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « LES FATALS PICARDS » à RADIANT - BELLEVUE (Caluir
@@ -5850,7 +5784,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MEUTE
 DTSTART:20270418T173000Z
 DTEND:20270418T200000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7GyPx@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Les bassesfont vibrer le sol\, les confettis tourbillonnent et
@@ -5869,7 +5803,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LA YEGROS
 DTSTART:20270421T180000Z
 DTEND:20270421T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7of_d@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Couronnée reine de la nu-cumbia\, LA YEGROS est une figure in
@@ -5889,7 +5823,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 DELUXE
 DTSTART:20270424T180000Z
 DTEND:20270424T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G_kA@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:NANANA PRODUCTION (2-L-R-21-5311 / 3-L-R-21-5312) PRESENTEDelu
@@ -5908,7 +5842,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ELECTRO SYMPHONY: ORCHESTRA DANCE PARTY - ELECTRO SYMPHONY
 DTSTART:20270425T170000Z
 DTEND:20270425T193000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uPoF@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:SOVA PRODUCTIONS PRESENTEORCHESTRA DANCE PARTY. Et si vous ven
@@ -5927,7 +5861,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GILBERT MONTAGNE
 DTSTART:20270502T180000Z
 DTEND:20270502T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7uZGv@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:DAMIEN NOUGAREDE & BACKSTAGE EVENT PRESENTENT : GILBERT MONTAG
@@ -5946,7 +5880,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LARKIN POE
 DTSTART:20270511T180000Z
 DTEND:20270511T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oN7O@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Concert « LARKIN POE » à RADIANT - BELLEVUE (Caluire Et Cui
@@ -5961,7 +5895,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 LOU ! SONATA 3 - CONCERT DESSINÉ
 DTSTART:20270513T180000Z
 DTEND:20270513T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78evf@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Julien Neel est auteur de bande dessinée et réalisateur. Il 
@@ -5980,7 +5914,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 MANON LISA
 DTSTART:20270513T180000Z
 DTEND:20270513T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o-uV@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:L’autrice\, compositrice et interprète a l’exigence du te
@@ -5992,10 +5926,29 @@ URL:https://www.ticketmaster.fr/fr/manifestation/manon-lisa-billet/idmanif
  /679144/idseance/4461374
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎵 SERGENT GARCIA
+DTSTART:20270518T180000Z
+DTEND:20270518T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7oMbI@agenda-lyon
+CATEGORIES:Concert
+DESCRIPTION:En 2027\, cela fera 30 ans que SERGENT GARCIA fait vibrer les 
+ scènes du monde entier avec sa Salsamuffin\, fusion irrésistible de regg
+ ae\, salsa\, rock\, ska et cumbia. Ce son métissé et unique célèbre la
+  diversité\, la liberté et la joie de danser ensemble\, au-delà des fro
+ ntières et des langues. SERGENT GARCIA reprend la route pour une tournée
+  dédiée à cette grande occasion\, avec une nouvelle…\n\n🎟 Billette
+ rie : https://www.ticketmaster.fr/fr/manifestation/sergent-garcia-billet/i
+ dmanif/681314/idseance/4477628
+LOCATION:LE TRANSBORDEUR\, 3 BD STALINGRAD\, 69100\, Villeurbanne
+URL:https://www.ticketmaster.fr/fr/manifestation/sergent-garcia-billet/idm
+ anif/681314/idseance/4477628
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎵 SUZANE
 DTSTART:20270518T180000Z
 DTEND:20270518T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7G6Fo@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Soyez parmi les premiers à réserver vos billetsPrévente Tic
@@ -6014,7 +5967,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 GROUNDATION - TRIBUTE TO BOB MARLEY
 DTSTART:20270520T180000Z
 DTEND:20270520T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A78UaM@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:GROUNDATIONUS - ReggaeFormé en 1998\, Groundation a su impose
@@ -6033,7 +5986,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 NIGHT FEVER – A TRIBUTE TO THE BEE GEES - NIGHT FEVER
 DTSTART:20270523T150000Z
 DTEND:20270523T173000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7C60O@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:NIGHT FEVER – A TRIBUTE TO THE BEE GEES L’hommage ultime a
@@ -6052,7 +6005,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BIRDPEN
 DTSTART:20270525T180000Z
 DTEND:20270525T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o_Oa@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:BIRDPEN : Le rock alternatif dans toute sa puissanceEntre ryth
@@ -6071,7 +6024,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 BALAVOINE MA BATAILLE
 DTSTART:20270525T180000Z
 DTEND:20270525T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7u7-U@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:ARTCOSCENE PRODUCTIONS ET AA ORGANISATION (LICENCE 2-1063978) 
@@ -6086,7 +6039,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 ROXANE BRUNEAU
 DTSTART:20270526T180000Z
 DTEND:20270526T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7ovuV@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:L’auteure-compositrice-interprète québécoise\, devenue un
@@ -6105,7 +6058,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 PAUL PERSONNE
 DTSTART:20270526T180000Z
 DTEND:20270526T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oxCF@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Après des années d’absence\, Paul Personne reprend la rout
@@ -6124,7 +6077,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 WAYNE BARRETT & THE SHADES OF SEPIA - WAYNE BARRETT
 DTSTART:20270527T180000Z
 DTEND:20270527T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7oP8a@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Wayne Barrett McGrath\, ex-chanteur de Slaughter and the Dogs
@@ -6143,7 +6096,7 @@ BEGIN:VEVENT
 SUMMARY:🎵 NOGA EREZ
 DTSTART:20270528T180000Z
 DTEND:20270528T203000Z
-DTSTAMP:20261130T162723Z
+DTSTAMP:20261207T163329Z
 UID:tm-ZkyMmBwZ1A7o_O8@agenda-lyon
 CATEGORIES:Concert
 DESCRIPTION:Alors qu’elle a électrisé Rock en Seine lors de son passag
@@ -6157,5 +6110,43 @@ DESCRIPTION:Alors qu’elle a électrisé Rock en Seine lors de son passag
 LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
 URL:https://www.ticketmaster.fr/fr/manifestation/noga-erez-billet/idmanif/
  678756/idseance/4459810
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 LE TOUR DU MONDE EN 80 MINUTES
+DTSTART:20270530T150000Z
+DTEND:20270530T173000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7u8aP@agenda-lyon
+CATEGORIES:Concert
+DESCRIPTION:Le Tour du Monde en 80 minutesÀ l’occasion de ses 80 ans\, 
+ l’Orchestre Symphonique de Lyon retrouve la scène du Radiant-Bellevue p
+ our un Tour du Monde en 80 minutes. Après Symphonie éclectique : de Carm
+ en aux Beatles et Symphonic Music’All : Lyon–Broadway avec escales\, l
+ ’OSL poursuit son goût du voyage musical et vous invite à une odyssée
+  où les frontières s’effacent au gré des partitions.Sous la…\n\n
+ 🎟 Billetterie : https://www.ticketmaster.fr/fr/manifestation/le-tour-du
+ -monde-en-80-minutes-billet/idmanif/661320/idtier/18864121
+LOCATION:RADIANT - BELLEVUE\, 1 RUE JEAN MOULIN\, 69300\, Caluire Et Cuire
+URL:https://www.ticketmaster.fr/fr/manifestation/le-tour-du-monde-en-80-mi
+ nutes-billet/idmanif/661320/idtier/18864121
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 DIIV
+DTSTART:20270603T180000Z
+DTEND:20270603T203000Z
+DTSTAMP:20261207T163329Z
+UID:tm-ZkyMmBwZ1A7oAOO@agenda-lyon
+CATEGORIES:Concert
+DESCRIPTION:Originaire de New York\, DIIV s’est imposé sur la scène in
+ die rock avec un son mêlant guitares atmosphériques\, textures shoegaze 
+ et mélodies accrocheuses. Au fil de ses albums\, le groupe composé de Za
+ chary Cole Smith\, Andrew Bailey\, Colin Caulfield et Ben Newman n’a ces
+ sé de faire évoluer son univers musical\, explorant de nouvelles sonorit
+ és tout en conservant une identité singulière. Avec ZIRP!\,…\n\n🎟 
+ Billetterie : https://www.ticketmaster.fr/fr/manifestation/diiv-billet/idm
+ anif/676951/idseance/4445820
+LOCATION:LE TRANSBORDEUR\, 3 BD STALINGRAD\, 69100\, Villeurbanne
+URL:https://www.ticketmaster.fr/fr/manifestation/diiv-billet/idmanif/67695
+ 1/idseance/4445820
 END:VEVENT
 END:VCALENDAR
